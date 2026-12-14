@@ -1,0 +1,39 @@
+==================================================================================
+  MEASLES OUTBREAK SIMULATOR  |  CMP7001 PRAC1  |  discrete-event model of Wales
+==================================================================================
+  Board          : Aneurin Bevan UHB
+  Runs / seed    : 200 runs, base seed 2026 (run i uses seed 2026+i)
+  p (transmit)   : 0.163
+  Effectiveness  : set A (Perry)
+  Interventions  : isolation off, catch-up ON (c = 0.50)
+  Fully suscept. : off   |   day cap: 365   |   threads: 2
+------------------------------------------------------------------------------------------------
+  Board shown above is ignored: every board in the data pack is run with these settings.
+  Aneurin Bevan UHB
+  Betsi Cadwaladr UHB
+  Cardiff and Vale UHB
+  Cwm Taf Morgannwg UHB
+  Hywel Dda UHB
+  Powys Teaching UHB
+  Swansea Bay UHB
+
+  OUTBREAK RISK BY HEALTH BOARD
+------------------------------------------------------------------------------------------------
+  Health board                Suscept.  P(out)        95% CI P(cap)      Mean   Median      SD    Max
+  Aneurin Bevan UHB             50,571   0.285  0.227-0.351  0.335    2307.5      4.0  3887.6  15369
+  Betsi Cadwaladr UHB           52,510   0.285  0.227-0.351  0.365    2011.2      3.0  3273.4  12350
+  Cardiff and Vale UHB          46,686   0.360  0.297-0.429  0.400    2931.7      4.0  4263.1  13379
+  Cwm Taf Morgannwg UHB         34,200   0.245  0.191-0.309  0.345    1111.2      4.0  1918.3   7520
+  Hywel Dda UHB                 28,463   0.315  0.255-0.382  0.380    1487.7      4.0  2307.9   8260
+  Powys Teaching UHB             9,497   0.385  0.320-0.454  0.410     865.6      5.0  1146.9   3301
+  Swansea Bay UHB               29,357   0.260  0.204-0.325  0.375    1134.6      6.5  1863.9   7043
+------------------------------------------------------------------------------------------------
+  Aneurin Bevan UHB          |##############.................................... 28.5%
+  Betsi Cadwaladr UHB        |##############.................................... 28.5%
+  Cardiff and Vale UHB       |##################................................ 36.0%
+  Cwm Taf Morgannwg UHB      |############...................................... 24.5%
+  Hywel Dda UHB              |################.................................. 31.5%
+  Powys Teaching UHB         |###################............................... 38.5%
+  Swansea Bay UHB            |#############..................................... 26.0%
+------------------------------------------------------------------------------------------------
+  CSV written to /home/claude/work/measles-sim/results/catchup50

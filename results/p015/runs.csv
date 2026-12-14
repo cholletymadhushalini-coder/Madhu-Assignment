@@ -1,0 +1,1401 @@
+board,run,seed,susceptible_at_start,total_cases,detected_cases,peak_daily,peak_day,duration,attack_rate,outbreak,hit_cap,direct_by_seed
+"Aneurin Bevan UHB",0,2026,50871,21225,11510,204,325,365,0.417232,true,true,3
+"Aneurin Bevan UHB",1,2027,50731,7,5,1,0,58,0.000138,false,false,1
+"Aneurin Bevan UHB",2,2028,50622,3,2,1,0,26,0.000059,false,false,1
+"Aneurin Bevan UHB",3,2029,50699,2,1,1,0,16,0.000039,false,false,1
+"Aneurin Bevan UHB",4,2030,50909,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",5,2031,50410,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",6,2032,50614,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",7,2033,50446,8,4,1,0,62,0.000159,false,false,2
+"Aneurin Bevan UHB",8,2034,50822,24672,14254,242,291,365,0.485459,true,true,2
+"Aneurin Bevan UHB",9,2035,50890,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",10,2036,50444,20731,11337,201,303,365,0.410971,true,true,4
+"Aneurin Bevan UHB",11,2037,50544,21673,11770,227,304,365,0.428795,true,true,2
+"Aneurin Bevan UHB",12,2038,50459,14638,7349,192,361,365,0.290097,true,true,1
+"Aneurin Bevan UHB",13,2039,50388,15600,7807,224,342,365,0.309598,true,true,1
+"Aneurin Bevan UHB",14,2040,50847,19792,10534,217,335,365,0.389246,true,true,2
+"Aneurin Bevan UHB",15,2041,50568,2,0,1,0,10,0.000040,false,false,1
+"Aneurin Bevan UHB",16,2042,50363,14679,7299,209,356,365,0.291464,true,true,1
+"Aneurin Bevan UHB",17,2043,50556,18235,9465,208,351,365,0.360689,true,true,1
+"Aneurin Bevan UHB",18,2044,50637,13410,6405,218,362,365,0.264826,true,true,2
+"Aneurin Bevan UHB",19,2045,50282,23337,13448,207,278,365,0.464122,true,true,2
+"Aneurin Bevan UHB",20,2046,50457,23064,13129,220,296,365,0.457102,true,true,3
+"Aneurin Bevan UHB",21,2047,50423,19715,10614,204,308,365,0.390992,true,true,1
+"Aneurin Bevan UHB",22,2048,50461,4,2,1,0,45,0.000079,false,false,1
+"Aneurin Bevan UHB",23,2049,50594,3,2,1,0,15,0.000059,false,false,2
+"Aneurin Bevan UHB",24,2050,50450,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",25,2051,50584,2,1,1,0,12,0.000040,false,false,1
+"Aneurin Bevan UHB",26,2052,50476,21867,12097,219,315,365,0.433216,true,true,2
+"Aneurin Bevan UHB",27,2053,51003,23003,12677,238,315,365,0.451013,true,true,1
+"Aneurin Bevan UHB",28,2054,50457,11290,5245,211,353,365,0.223755,true,true,1
+"Aneurin Bevan UHB",29,2055,50540,2,1,1,0,10,0.000040,false,false,1
+"Aneurin Bevan UHB",30,2056,50624,24567,14391,203,257,365,0.485284,true,true,4
+"Aneurin Bevan UHB",31,2057,50558,9,5,1,0,51,0.000178,false,false,1
+"Aneurin Bevan UHB",32,2058,50573,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",33,2059,50767,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",34,2060,50568,23582,13692,209,276,365,0.466342,true,true,2
+"Aneurin Bevan UHB",35,2061,50588,13879,6743,207,353,365,0.274354,true,true,2
+"Aneurin Bevan UHB",36,2062,50384,15614,7901,207,347,365,0.309900,true,true,4
+"Aneurin Bevan UHB",37,2063,50476,21357,11740,217,325,365,0.423112,true,true,1
+"Aneurin Bevan UHB",38,2064,50610,21934,12126,213,295,365,0.433393,true,true,1
+"Aneurin Bevan UHB",39,2065,50318,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",40,2066,50249,12906,6172,210,359,365,0.256841,true,true,1
+"Aneurin Bevan UHB",41,2067,50813,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",42,2068,50558,24299,13986,218,270,365,0.480616,true,true,4
+"Aneurin Bevan UHB",43,2069,50765,24709,14513,212,271,365,0.486733,true,true,1
+"Aneurin Bevan UHB",44,2070,50863,2,0,1,0,13,0.000039,false,false,1
+"Aneurin Bevan UHB",45,2071,50638,22767,12845,216,306,365,0.449603,true,true,2
+"Aneurin Bevan UHB",46,2072,50697,3,3,2,16,16,0.000059,false,false,2
+"Aneurin Bevan UHB",47,2073,50640,5,4,1,0,38,0.000099,false,false,2
+"Aneurin Bevan UHB",48,2074,50459,13591,6651,193,347,365,0.269347,true,true,1
+"Aneurin Bevan UHB",49,2075,50406,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",50,2076,50357,7,5,1,0,57,0.000139,false,false,1
+"Aneurin Bevan UHB",51,2077,50477,24097,13997,208,287,365,0.477386,true,true,4
+"Aneurin Bevan UHB",52,2078,50528,4941,2101,127,364,365,0.097787,true,true,2
+"Aneurin Bevan UHB",53,2079,51028,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",54,2080,50461,4,3,2,14,27,0.000079,false,false,2
+"Aneurin Bevan UHB",55,2081,50605,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",56,2082,51002,6,5,2,27,32,0.000118,false,false,2
+"Aneurin Bevan UHB",57,2083,50637,13,7,1,0,81,0.000257,false,false,2
+"Aneurin Bevan UHB",58,2084,50510,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",59,2085,50936,23368,12844,247,310,365,0.458772,true,true,1
+"Aneurin Bevan UHB",60,2086,50760,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",61,2087,50560,20999,11426,215,306,365,0.415328,true,true,1
+"Aneurin Bevan UHB",62,2088,50899,2,1,1,0,16,0.000039,false,false,1
+"Aneurin Bevan UHB",63,2089,50372,22499,12628,203,295,365,0.446657,true,true,4
+"Aneurin Bevan UHB",64,2090,50454,22577,12622,209,290,365,0.447477,true,true,1
+"Aneurin Bevan UHB",65,2091,50180,2,1,1,0,16,0.000040,false,false,1
+"Aneurin Bevan UHB",66,2092,49997,22690,12824,213,296,365,0.453827,true,true,1
+"Aneurin Bevan UHB",67,2093,50873,5,3,1,0,59,0.000098,false,false,1
+"Aneurin Bevan UHB",68,2094,50424,24566,14536,235,286,365,0.487189,true,true,2
+"Aneurin Bevan UHB",69,2095,50687,2,0,1,0,17,0.000039,false,false,1
+"Aneurin Bevan UHB",70,2096,50830,22276,12311,225,327,365,0.438245,true,true,2
+"Aneurin Bevan UHB",71,2097,50274,13531,6590,196,363,365,0.269145,true,true,1
+"Aneurin Bevan UHB",72,2098,50482,23105,13232,202,274,365,0.457688,true,true,4
+"Aneurin Bevan UHB",73,2099,50291,17103,8851,201,340,365,0.340081,true,true,1
+"Aneurin Bevan UHB",74,2100,50541,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",75,2101,50768,23973,13767,228,275,365,0.472207,true,true,2
+"Aneurin Bevan UHB",76,2102,50659,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",77,2103,50260,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",78,2104,50859,2,2,1,0,12,0.000039,false,false,1
+"Aneurin Bevan UHB",79,2105,50636,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",80,2106,50507,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",81,2107,50394,20853,11599,203,297,365,0.413799,true,true,3
+"Aneurin Bevan UHB",82,2108,50466,6,3,2,11,39,0.000119,false,false,2
+"Aneurin Bevan UHB",83,2109,50599,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",84,2110,50624,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",85,2111,50561,21084,11682,212,290,365,0.417001,true,true,1
+"Aneurin Bevan UHB",86,2112,50240,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",87,2113,50467,17577,9246,194,338,365,0.348287,true,true,3
+"Aneurin Bevan UHB",88,2114,50364,12541,6070,208,358,365,0.249007,true,true,1
+"Aneurin Bevan UHB",89,2115,50708,21867,12103,211,317,365,0.431234,true,true,5
+"Aneurin Bevan UHB",90,2116,50450,23804,13411,226,312,365,0.471833,true,true,1
+"Aneurin Bevan UHB",91,2117,50267,15311,7709,206,346,365,0.304593,true,true,2
+"Aneurin Bevan UHB",92,2118,50887,25599,15095,218,255,365,0.503056,true,true,3
+"Aneurin Bevan UHB",93,2119,50359,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",94,2120,50499,19963,10822,216,318,365,0.395315,true,true,2
+"Aneurin Bevan UHB",95,2121,50304,18097,9536,195,324,365,0.359753,true,true,3
+"Aneurin Bevan UHB",96,2122,50338,17227,8923,205,355,365,0.342227,true,true,3
+"Aneurin Bevan UHB",97,2123,50614,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",98,2124,50968,2,2,1,0,15,0.000039,false,false,1
+"Aneurin Bevan UHB",99,2125,50559,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",100,2126,50426,23882,13803,196,244,365,0.473605,true,true,5
+"Aneurin Bevan UHB",101,2127,50379,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",102,2128,50450,16443,8401,204,347,365,0.325927,true,true,3
+"Aneurin Bevan UHB",103,2129,50748,16581,8481,217,350,365,0.326732,true,true,1
+"Aneurin Bevan UHB",104,2130,50809,2,2,1,0,13,0.000039,false,false,1
+"Aneurin Bevan UHB",105,2131,50666,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",106,2132,50377,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",107,2133,51133,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",108,2134,50393,3,3,1,0,25,0.000060,false,false,1
+"Aneurin Bevan UHB",109,2135,50551,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",110,2136,50815,5,2,1,0,28,0.000098,false,false,1
+"Aneurin Bevan UHB",111,2137,50737,25779,15206,225,252,365,0.508091,true,true,3
+"Aneurin Bevan UHB",112,2138,50460,18900,9996,212,332,365,0.374554,true,true,3
+"Aneurin Bevan UHB",113,2139,50198,18955,10002,226,329,365,0.377605,true,true,2
+"Aneurin Bevan UHB",114,2140,50615,3,2,1,0,17,0.000059,false,false,2
+"Aneurin Bevan UHB",115,2141,50416,22304,12313,230,302,365,0.442399,true,true,2
+"Aneurin Bevan UHB",116,2142,50491,20850,11431,205,316,365,0.412945,true,true,2
+"Aneurin Bevan UHB",117,2143,50665,21076,11708,214,310,365,0.415987,true,true,4
+"Aneurin Bevan UHB",118,2144,50689,2,1,1,0,16,0.000039,false,false,1
+"Aneurin Bevan UHB",119,2145,50936,20924,11371,215,322,365,0.410790,true,true,1
+"Aneurin Bevan UHB",120,2146,50655,16788,8504,227,357,365,0.331418,true,true,2
+"Aneurin Bevan UHB",121,2147,50818,14,8,3,10,57,0.000275,false,false,5
+"Aneurin Bevan UHB",122,2148,50364,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",123,2149,50783,8,6,2,15,67,0.000158,false,false,2
+"Aneurin Bevan UHB",124,2150,50686,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",125,2151,50627,25247,14763,211,265,365,0.498686,true,true,3
+"Aneurin Bevan UHB",126,2152,50551,11582,5477,197,363,365,0.229115,true,true,3
+"Aneurin Bevan UHB",127,2153,50345,3,1,1,0,26,0.000060,false,false,1
+"Aneurin Bevan UHB",128,2154,50450,19495,10394,207,337,365,0.386422,true,true,1
+"Aneurin Bevan UHB",129,2155,50690,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",130,2156,50734,24685,14400,220,270,365,0.486557,true,true,2
+"Aneurin Bevan UHB",131,2157,50221,20256,10925,209,311,365,0.403337,true,true,2
+"Aneurin Bevan UHB",132,2158,50974,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",133,2159,50726,19812,10444,228,329,365,0.390569,true,true,1
+"Aneurin Bevan UHB",134,2160,50720,25705,15201,232,260,365,0.506802,true,true,3
+"Aneurin Bevan UHB",135,2161,50353,22806,13161,194,284,365,0.452922,true,true,3
+"Aneurin Bevan UHB",136,2162,50759,4,3,1,0,22,0.000079,false,false,1
+"Aneurin Bevan UHB",137,2163,50513,23596,13583,216,288,365,0.467127,true,true,2
+"Aneurin Bevan UHB",138,2164,50741,11894,5663,200,365,365,0.234406,true,true,2
+"Aneurin Bevan UHB",139,2165,50326,13538,6756,189,357,365,0.269006,true,true,3
+"Aneurin Bevan UHB",140,2166,50738,16746,8661,189,339,365,0.330048,true,true,3
+"Aneurin Bevan UHB",141,2167,50346,2,1,1,0,13,0.000040,false,false,1
+"Aneurin Bevan UHB",142,2168,50590,25440,14939,230,253,365,0.502866,true,true,3
+"Aneurin Bevan UHB",143,2169,50644,3,2,1,0,23,0.000059,false,false,1
+"Aneurin Bevan UHB",144,2170,50450,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",145,2171,50569,2,1,1,0,13,0.000040,false,false,1
+"Aneurin Bevan UHB",146,2172,50958,25529,14896,240,287,365,0.500981,true,true,3
+"Aneurin Bevan UHB",147,2173,50557,17071,8895,193,350,365,0.337658,true,true,3
+"Aneurin Bevan UHB",148,2174,50494,2,1,1,0,16,0.000040,false,false,1
+"Aneurin Bevan UHB",149,2175,50527,21450,12047,206,318,365,0.424526,true,true,3
+"Aneurin Bevan UHB",150,2176,50740,18,12,2,40,126,0.000355,false,false,1
+"Aneurin Bevan UHB",151,2177,50680,19197,9990,227,323,365,0.378788,true,true,3
+"Aneurin Bevan UHB",152,2178,50701,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",153,2179,50686,4,2,1,0,26,0.000079,false,false,1
+"Aneurin Bevan UHB",154,2180,50561,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",155,2181,50156,15247,7663,201,358,365,0.303992,true,true,3
+"Aneurin Bevan UHB",156,2182,50688,21790,12000,219,328,365,0.429885,true,true,2
+"Aneurin Bevan UHB",157,2183,50973,3,3,1,0,26,0.000059,false,false,1
+"Aneurin Bevan UHB",158,2184,50340,23657,13329,213,307,365,0.469944,true,true,2
+"Aneurin Bevan UHB",159,2185,50853,3987,1696,106,364,365,0.078402,true,true,1
+"Aneurin Bevan UHB",160,2186,50600,14603,7287,200,350,365,0.288597,true,true,1
+"Aneurin Bevan UHB",161,2187,50694,3,2,1,0,13,0.000059,false,false,2
+"Aneurin Bevan UHB",162,2188,50583,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",163,2189,50431,13711,6586,227,363,365,0.271876,true,true,1
+"Aneurin Bevan UHB",164,2190,50355,12,4,2,65,65,0.000238,false,false,3
+"Aneurin Bevan UHB",165,2191,50800,2,2,1,0,17,0.000039,false,false,1
+"Aneurin Bevan UHB",166,2192,50643,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",167,2193,50629,4,1,1,0,47,0.000079,false,false,1
+"Aneurin Bevan UHB",168,2194,50628,3,1,1,0,28,0.000059,false,false,1
+"Aneurin Bevan UHB",169,2195,50494,5,2,1,0,40,0.000099,false,false,1
+"Aneurin Bevan UHB",170,2196,50498,18623,9755,209,343,365,0.368787,true,true,1
+"Aneurin Bevan UHB",171,2197,50320,22567,12784,204,294,365,0.448470,true,true,1
+"Aneurin Bevan UHB",172,2198,50530,6204,2760,144,364,365,0.122779,true,true,3
+"Aneurin Bevan UHB",173,2199,50534,1,1,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",174,2200,50467,9,5,2,27,58,0.000178,false,false,2
+"Aneurin Bevan UHB",175,2201,50486,25120,14737,212,261,365,0.497564,true,true,5
+"Aneurin Bevan UHB",176,2202,50538,20166,11002,201,314,365,0.399026,true,true,2
+"Aneurin Bevan UHB",177,2203,50312,2,2,1,0,16,0.000040,false,false,1
+"Aneurin Bevan UHB",178,2204,50469,23725,13482,222,280,365,0.470091,true,true,1
+"Aneurin Bevan UHB",179,2205,50476,10059,4676,197,362,365,0.199283,true,true,1
+"Aneurin Bevan UHB",180,2206,50478,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",181,2207,50680,19274,10074,218,325,365,0.380308,true,true,3
+"Aneurin Bevan UHB",182,2208,50386,21251,11757,202,319,365,0.421764,true,true,2
+"Aneurin Bevan UHB",183,2209,50494,10025,4735,191,364,365,0.198538,true,true,1
+"Aneurin Bevan UHB",184,2210,50385,23443,13501,207,288,365,0.465277,true,true,2
+"Aneurin Bevan UHB",185,2211,50771,2,2,1,0,13,0.000039,false,false,1
+"Aneurin Bevan UHB",186,2212,50368,2,0,1,0,12,0.000040,false,false,1
+"Aneurin Bevan UHB",187,2213,50518,21254,11873,201,303,365,0.420721,true,true,2
+"Aneurin Bevan UHB",188,2214,50395,19437,10424,202,332,365,0.385693,true,true,1
+"Aneurin Bevan UHB",189,2215,50632,3,3,1,0,16,0.000059,false,false,2
+"Aneurin Bevan UHB",190,2216,50659,5,2,1,0,39,0.000099,false,false,1
+"Aneurin Bevan UHB",191,2217,50506,1,0,1,0,0,0.000020,false,false,0
+"Aneurin Bevan UHB",192,2218,50703,30,18,3,57,137,0.000592,false,false,1
+"Aneurin Bevan UHB",193,2219,50606,23500,13344,218,283,365,0.464372,true,true,2
+"Aneurin Bevan UHB",194,2220,50495,18281,9615,198,336,365,0.362036,true,true,3
+"Aneurin Bevan UHB",195,2221,50533,3910,1652,103,365,365,0.077375,true,true,1
+"Aneurin Bevan UHB",196,2222,50644,18800,9804,228,331,365,0.371219,true,true,4
+"Aneurin Bevan UHB",197,2223,50558,5,2,1,0,37,0.000099,false,false,1
+"Aneurin Bevan UHB",198,2224,50446,17749,9187,230,342,365,0.351842,true,true,2
+"Aneurin Bevan UHB",199,2225,50636,21214,11610,219,326,365,0.418951,true,true,2
+"Betsi Cadwaladr UHB",0,2026,52440,2,0,1,0,12,0.000038,false,false,1
+"Betsi Cadwaladr UHB",1,2027,52653,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",2,2028,52445,6,1,2,36,47,0.000114,false,false,1
+"Betsi Cadwaladr UHB",3,2029,52596,2,2,1,0,10,0.000038,false,false,1
+"Betsi Cadwaladr UHB",4,2030,52713,8705,4099,154,365,365,0.165140,true,true,1
+"Betsi Cadwaladr UHB",5,2031,52223,20046,11126,201,313,365,0.383854,true,true,1
+"Betsi Cadwaladr UHB",6,2032,52420,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",7,2033,52378,16930,9089,171,336,365,0.323227,true,true,2
+"Betsi Cadwaladr UHB",8,2034,52299,19713,10844,190,311,365,0.376929,true,true,3
+"Betsi Cadwaladr UHB",9,2035,52566,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",10,2036,52423,15101,7935,172,346,365,0.288061,true,true,3
+"Betsi Cadwaladr UHB",11,2037,52657,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",12,2038,52635,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",13,2039,52471,16551,8618,179,343,365,0.315431,true,true,1
+"Betsi Cadwaladr UHB",14,2040,52703,5,4,1,0,52,0.000095,false,false,1
+"Betsi Cadwaladr UHB",15,2041,52242,4,3,1,0,40,0.000077,false,false,1
+"Betsi Cadwaladr UHB",16,2042,52529,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",17,2043,52254,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",18,2044,52626,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",19,2045,52281,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",20,2046,52616,2,2,1,0,16,0.000038,false,false,1
+"Betsi Cadwaladr UHB",21,2047,52305,11202,5362,191,358,365,0.214167,true,true,2
+"Betsi Cadwaladr UHB",22,2048,52410,20559,11637,162,287,365,0.392272,true,true,3
+"Betsi Cadwaladr UHB",23,2049,52796,5,2,1,0,41,0.000095,false,false,1
+"Betsi Cadwaladr UHB",24,2050,52282,559,245,19,364,365,0.010692,false,true,2
+"Betsi Cadwaladr UHB",25,2051,52398,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",26,2052,52561,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",27,2053,52852,15962,8185,201,345,365,0.302013,true,true,2
+"Betsi Cadwaladr UHB",28,2054,52508,20887,11802,173,299,365,0.397787,true,true,2
+"Betsi Cadwaladr UHB",29,2055,52438,4,1,1,0,26,0.000076,false,false,2
+"Betsi Cadwaladr UHB",30,2056,52619,18454,9929,181,337,365,0.350710,true,true,2
+"Betsi Cadwaladr UHB",31,2057,52805,19192,10438,197,313,365,0.363450,true,true,2
+"Betsi Cadwaladr UHB",32,2058,52537,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",33,2059,52742,29,22,2,56,122,0.000550,false,false,2
+"Betsi Cadwaladr UHB",34,2060,52319,14143,7159,184,358,365,0.270322,true,true,2
+"Betsi Cadwaladr UHB",35,2061,52441,16889,8832,187,323,365,0.322057,true,true,1
+"Betsi Cadwaladr UHB",36,2062,52241,14891,7542,184,365,365,0.285044,true,true,1
+"Betsi Cadwaladr UHB",37,2063,52498,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",38,2064,52535,15441,7914,197,337,365,0.293918,true,true,1
+"Betsi Cadwaladr UHB",39,2065,52289,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",40,2066,52306,17205,9047,186,314,365,0.328930,true,true,2
+"Betsi Cadwaladr UHB",41,2067,52249,18716,10150,192,332,365,0.358208,true,true,4
+"Betsi Cadwaladr UHB",42,2068,52443,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",43,2069,52839,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",44,2070,52470,14022,7045,187,362,365,0.267238,true,true,2
+"Betsi Cadwaladr UHB",45,2071,52591,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",46,2072,52728,4177,1841,101,357,365,0.079218,true,true,1
+"Betsi Cadwaladr UHB",47,2073,52580,56,35,2,44,335,0.001065,false,false,3
+"Betsi Cadwaladr UHB",48,2074,52813,17464,9377,200,330,365,0.330676,true,true,2
+"Betsi Cadwaladr UHB",49,2075,52359,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",50,2076,52402,8,2,1,0,64,0.000153,false,false,1
+"Betsi Cadwaladr UHB",51,2077,52317,17371,9282,173,332,365,0.332034,true,true,3
+"Betsi Cadwaladr UHB",52,2078,52612,7,5,1,0,37,0.000133,false,false,3
+"Betsi Cadwaladr UHB",53,2079,52751,6399,2886,138,364,365,0.121306,true,true,2
+"Betsi Cadwaladr UHB",54,2080,52740,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",55,2081,52629,2,2,1,0,16,0.000038,false,false,1
+"Betsi Cadwaladr UHB",56,2082,52438,20441,11504,165,308,365,0.389813,true,true,2
+"Betsi Cadwaladr UHB",57,2083,52505,9,3,2,12,57,0.000171,false,false,2
+"Betsi Cadwaladr UHB",58,2084,52347,4748,2152,106,365,365,0.090702,true,true,1
+"Betsi Cadwaladr UHB",59,2085,52870,3,2,1,0,14,0.000057,false,false,2
+"Betsi Cadwaladr UHB",60,2086,52292,20682,11717,167,291,365,0.395510,true,true,3
+"Betsi Cadwaladr UHB",61,2087,52222,10161,4895,157,365,365,0.194573,true,true,3
+"Betsi Cadwaladr UHB",62,2088,52631,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",63,2089,52216,19669,10884,170,299,365,0.376685,true,true,3
+"Betsi Cadwaladr UHB",64,2090,52407,16508,8552,195,360,365,0.314996,true,true,4
+"Betsi Cadwaladr UHB",65,2091,52219,16271,8555,184,354,365,0.311592,true,true,2
+"Betsi Cadwaladr UHB",66,2092,52235,11931,5821,181,364,365,0.228410,true,true,2
+"Betsi Cadwaladr UHB",67,2093,52924,10339,5015,168,347,365,0.195356,true,true,4
+"Betsi Cadwaladr UHB",68,2094,52555,14671,7540,187,348,365,0.279155,true,true,3
+"Betsi Cadwaladr UHB",69,2095,52368,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",70,2096,52502,2,1,1,0,13,0.000038,false,false,1
+"Betsi Cadwaladr UHB",71,2097,52263,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",72,2098,52191,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",73,2099,52269,19463,10624,185,322,365,0.372362,true,true,1
+"Betsi Cadwaladr UHB",74,2100,52828,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",75,2101,52680,18675,10123,193,318,365,0.354499,true,true,1
+"Betsi Cadwaladr UHB",76,2102,52693,12310,6137,170,340,365,0.233617,true,true,2
+"Betsi Cadwaladr UHB",77,2103,52249,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",78,2104,52624,2,1,1,0,13,0.000038,false,false,1
+"Betsi Cadwaladr UHB",79,2105,52495,19833,10822,182,316,365,0.377807,true,true,3
+"Betsi Cadwaladr UHB",80,2106,52815,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",81,2107,52464,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",82,2108,52416,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",83,2109,52615,7,4,2,28,56,0.000133,false,false,1
+"Betsi Cadwaladr UHB",84,2110,52396,14243,7346,177,356,365,0.271834,true,true,2
+"Betsi Cadwaladr UHB",85,2111,52442,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",86,2112,52415,4838,2133,122,365,365,0.092302,true,true,1
+"Betsi Cadwaladr UHB",87,2113,52651,2,1,1,0,11,0.000038,false,false,1
+"Betsi Cadwaladr UHB",88,2114,52280,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",89,2115,52537,5105,2241,114,363,365,0.097170,true,true,1
+"Betsi Cadwaladr UHB",90,2116,52576,11339,5418,195,365,365,0.215669,true,true,1
+"Betsi Cadwaladr UHB",91,2117,52500,15999,8238,190,341,365,0.304743,true,true,1
+"Betsi Cadwaladr UHB",92,2118,52755,3,1,1,0,30,0.000057,false,false,1
+"Betsi Cadwaladr UHB",93,2119,52029,15373,7935,191,353,365,0.295470,true,true,1
+"Betsi Cadwaladr UHB",94,2120,52341,18406,9990,177,325,365,0.351655,true,true,2
+"Betsi Cadwaladr UHB",95,2121,52372,4,3,1,0,32,0.000076,false,false,1
+"Betsi Cadwaladr UHB",96,2122,52318,19885,10905,186,309,365,0.380080,true,true,3
+"Betsi Cadwaladr UHB",97,2123,52742,15201,7810,188,349,365,0.288214,true,true,2
+"Betsi Cadwaladr UHB",98,2124,52445,9125,4212,160,356,365,0.173992,true,true,3
+"Betsi Cadwaladr UHB",99,2125,52263,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",100,2126,52591,3,2,1,0,26,0.000057,false,false,1
+"Betsi Cadwaladr UHB",101,2127,52846,20661,11325,210,328,365,0.390966,true,true,1
+"Betsi Cadwaladr UHB",102,2128,52335,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",103,2129,52476,13649,6912,179,364,365,0.260100,true,true,2
+"Betsi Cadwaladr UHB",104,2130,52875,2,2,1,0,16,0.000038,false,false,1
+"Betsi Cadwaladr UHB",105,2131,52573,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",106,2132,52510,2269,999,53,363,365,0.043211,false,true,2
+"Betsi Cadwaladr UHB",107,2133,52928,18027,9393,196,343,365,0.340595,true,true,3
+"Betsi Cadwaladr UHB",108,2134,52467,15360,7918,181,351,365,0.292755,true,true,2
+"Betsi Cadwaladr UHB",109,2135,52291,4,1,1,0,37,0.000076,false,false,1
+"Betsi Cadwaladr UHB",110,2136,52708,18764,10284,177,309,365,0.355999,true,true,1
+"Betsi Cadwaladr UHB",111,2137,52602,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",112,2138,52128,9896,4704,162,363,365,0.189840,true,true,2
+"Betsi Cadwaladr UHB",113,2139,52557,2,1,1,0,12,0.000038,false,false,1
+"Betsi Cadwaladr UHB",114,2140,52349,13324,6680,173,347,365,0.254523,true,true,2
+"Betsi Cadwaladr UHB",115,2141,52429,3621,1680,91,365,365,0.069065,true,true,1
+"Betsi Cadwaladr UHB",116,2142,52376,2,2,1,0,12,0.000038,false,false,1
+"Betsi Cadwaladr UHB",117,2143,52834,9584,4536,163,363,365,0.181398,true,true,1
+"Betsi Cadwaladr UHB",118,2144,52618,19848,10901,175,306,365,0.377209,true,true,3
+"Betsi Cadwaladr UHB",119,2145,52453,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",120,2146,52442,10655,5097,161,356,365,0.203177,true,true,1
+"Betsi Cadwaladr UHB",121,2147,52566,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",122,2148,52645,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",123,2149,52563,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",124,2150,52573,9965,4722,163,361,365,0.189546,true,true,3
+"Betsi Cadwaladr UHB",125,2151,52661,14,9,2,58,128,0.000266,false,false,1
+"Betsi Cadwaladr UHB",126,2152,52517,6718,3055,146,364,365,0.127920,true,true,3
+"Betsi Cadwaladr UHB",127,2153,52338,2,1,1,0,12,0.000038,false,false,1
+"Betsi Cadwaladr UHB",128,2154,52396,2,1,1,0,10,0.000038,false,false,1
+"Betsi Cadwaladr UHB",129,2155,52694,17129,9067,180,348,365,0.325065,true,true,4
+"Betsi Cadwaladr UHB",130,2156,52515,18280,9880,191,330,365,0.348091,true,true,1
+"Betsi Cadwaladr UHB",131,2157,52417,19482,10777,185,299,365,0.371673,true,true,2
+"Betsi Cadwaladr UHB",132,2158,52837,8689,3933,170,358,365,0.164449,true,true,2
+"Betsi Cadwaladr UHB",133,2159,52600,4,3,1,0,40,0.000076,false,false,1
+"Betsi Cadwaladr UHB",134,2160,52513,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",135,2161,52117,2,1,1,0,14,0.000038,false,false,1
+"Betsi Cadwaladr UHB",136,2162,52735,3,1,1,0,32,0.000057,false,false,1
+"Betsi Cadwaladr UHB",137,2163,52465,17,6,2,31,95,0.000324,false,false,1
+"Betsi Cadwaladr UHB",138,2164,52618,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",139,2165,52236,4867,2171,102,359,365,0.093173,true,true,1
+"Betsi Cadwaladr UHB",140,2166,52798,16710,8610,210,341,365,0.316489,true,true,1
+"Betsi Cadwaladr UHB",141,2167,52409,8,6,2,26,49,0.000153,false,false,1
+"Betsi Cadwaladr UHB",142,2168,52283,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",143,2169,52550,5,2,1,0,40,0.000095,false,false,2
+"Betsi Cadwaladr UHB",144,2170,52727,10038,4719,184,362,365,0.190377,true,true,2
+"Betsi Cadwaladr UHB",145,2171,52716,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",146,2172,52617,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",147,2173,52777,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",148,2174,52459,3,3,1,0,27,0.000057,false,false,1
+"Betsi Cadwaladr UHB",149,2175,52507,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",150,2176,52847,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",151,2177,52538,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",152,2178,52648,6775,3182,139,363,365,0.128685,true,true,1
+"Betsi Cadwaladr UHB",153,2179,52547,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",154,2180,52528,21827,12378,209,300,365,0.415531,true,true,2
+"Betsi Cadwaladr UHB",155,2181,52176,14214,7335,176,344,365,0.272424,true,true,3
+"Betsi Cadwaladr UHB",156,2182,52518,6,3,1,0,59,0.000114,false,false,1
+"Betsi Cadwaladr UHB",157,2183,52633,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",158,2184,52777,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",159,2185,52575,21724,12209,199,310,365,0.413200,true,true,2
+"Betsi Cadwaladr UHB",160,2186,52782,6124,2797,127,364,365,0.116024,true,true,1
+"Betsi Cadwaladr UHB",161,2187,52840,22262,12593,187,277,365,0.421310,true,true,2
+"Betsi Cadwaladr UHB",162,2188,52379,11,7,2,27,92,0.000210,false,false,1
+"Betsi Cadwaladr UHB",163,2189,52388,20252,11453,175,292,365,0.386577,true,true,3
+"Betsi Cadwaladr UHB",164,2190,52236,5,3,1,0,50,0.000096,false,false,1
+"Betsi Cadwaladr UHB",165,2191,52874,8,5,1,0,83,0.000151,false,false,1
+"Betsi Cadwaladr UHB",166,2192,52741,18351,9947,178,315,365,0.347946,true,true,3
+"Betsi Cadwaladr UHB",167,2193,52748,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",168,2194,52681,2,0,1,0,11,0.000038,false,false,1
+"Betsi Cadwaladr UHB",169,2195,52412,7,6,1,0,42,0.000134,false,false,3
+"Betsi Cadwaladr UHB",170,2196,52561,3,3,2,12,12,0.000057,false,false,2
+"Betsi Cadwaladr UHB",171,2197,52429,7340,3529,143,363,365,0.139999,true,true,1
+"Betsi Cadwaladr UHB",172,2198,52456,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",173,2199,52347,21578,12051,198,295,365,0.412211,true,true,2
+"Betsi Cadwaladr UHB",174,2200,52362,4,2,1,0,28,0.000076,false,false,2
+"Betsi Cadwaladr UHB",175,2201,52477,2,1,1,0,13,0.000038,false,false,1
+"Betsi Cadwaladr UHB",176,2202,52637,2,1,1,0,11,0.000038,false,false,1
+"Betsi Cadwaladr UHB",177,2203,52446,3,2,1,0,23,0.000057,false,false,1
+"Betsi Cadwaladr UHB",178,2204,52270,19658,10795,179,306,365,0.376086,true,true,2
+"Betsi Cadwaladr UHB",179,2205,52548,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",180,2206,52244,22233,13055,186,286,365,0.425561,true,true,3
+"Betsi Cadwaladr UHB",181,2207,52662,17074,8767,211,325,365,0.324219,true,true,2
+"Betsi Cadwaladr UHB",182,2208,52185,3,1,1,0,21,0.000057,false,false,1
+"Betsi Cadwaladr UHB",183,2209,52451,10,6,2,13,54,0.000191,false,false,3
+"Betsi Cadwaladr UHB",184,2210,52523,6,4,2,10,38,0.000114,false,false,2
+"Betsi Cadwaladr UHB",185,2211,52764,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",186,2212,52422,10575,4967,181,355,365,0.201728,true,true,2
+"Betsi Cadwaladr UHB",187,2213,52427,3558,1545,86,362,365,0.067866,true,true,1
+"Betsi Cadwaladr UHB",188,2214,52463,3961,1748,89,363,365,0.075501,true,true,2
+"Betsi Cadwaladr UHB",189,2215,52315,11286,5506,173,353,365,0.215732,true,true,1
+"Betsi Cadwaladr UHB",190,2216,52500,1,1,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",191,2217,52392,14115,7314,169,352,365,0.269411,true,true,2
+"Betsi Cadwaladr UHB",192,2218,52330,17071,9110,174,333,365,0.326218,true,true,3
+"Betsi Cadwaladr UHB",193,2219,52653,1,0,1,0,0,0.000019,false,false,0
+"Betsi Cadwaladr UHB",194,2220,52323,5,4,1,0,42,0.000096,false,false,1
+"Betsi Cadwaladr UHB",195,2221,52480,19531,10544,177,307,365,0.372161,true,true,5
+"Betsi Cadwaladr UHB",196,2222,52733,12789,6219,199,355,365,0.242524,true,true,2
+"Betsi Cadwaladr UHB",197,2223,52527,18631,10024,187,326,365,0.354694,true,true,1
+"Betsi Cadwaladr UHB",198,2224,52528,18449,9738,196,330,365,0.351222,true,true,1
+"Betsi Cadwaladr UHB",199,2225,52427,1,0,1,0,0,0.000019,false,false,0
+"Cardiff and Vale UHB",0,2026,46873,24557,14101,240,296,365,0.523905,true,true,1
+"Cardiff and Vale UHB",1,2027,46873,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",2,2028,46684,24310,14257,225,258,365,0.520735,true,true,2
+"Cardiff and Vale UHB",3,2029,46378,1,1,1,0,0,0.000022,false,false,0
+"Cardiff and Vale UHB",4,2030,47055,25321,14898,227,252,365,0.538115,true,true,4
+"Cardiff and Vale UHB",5,2031,46489,1,0,1,0,0,0.000022,false,false,0
+"Cardiff and Vale UHB",6,2032,46935,22818,12590,256,306,365,0.486162,true,true,2
+"Cardiff and Vale UHB",7,2033,46317,25744,15234,240,247,365,0.555822,true,true,2
+"Cardiff and Vale UHB",8,2034,46475,1,1,1,0,0,0.000022,false,false,0
+"Cardiff and Vale UHB",9,2035,46628,20943,11237,224,318,365,0.449151,true,true,1
+"Cardiff and Vale UHB",10,2036,46427,9,4,1,0,86,0.000194,false,false,1
+"Cardiff and Vale UHB",11,2037,46647,3,2,1,0,17,0.000064,false,false,2
+"Cardiff and Vale UHB",12,2038,46677,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",13,2039,46478,21876,12218,220,311,365,0.470674,true,true,3
+"Cardiff and Vale UHB",14,2040,46743,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",15,2041,46600,3,0,1,0,25,0.000064,false,false,1
+"Cardiff and Vale UHB",16,2042,46712,2,1,1,0,16,0.000043,false,false,1
+"Cardiff and Vale UHB",17,2043,46555,23204,13468,224,299,365,0.498421,true,true,2
+"Cardiff and Vale UHB",18,2044,46869,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",19,2045,46444,14946,7307,217,348,365,0.321807,true,true,2
+"Cardiff and Vale UHB",20,2046,46732,23660,13327,251,301,365,0.506291,true,true,3
+"Cardiff and Vale UHB",21,2047,46657,24582,14393,247,295,365,0.526866,true,true,1
+"Cardiff and Vale UHB",22,2048,46682,8,3,2,26,48,0.000171,false,false,1
+"Cardiff and Vale UHB",23,2049,46747,20008,10549,243,325,365,0.428006,true,true,3
+"Cardiff and Vale UHB",24,2050,46639,17361,8791,233,346,365,0.372242,true,true,3
+"Cardiff and Vale UHB",25,2051,46680,18787,9755,246,339,365,0.402464,true,true,2
+"Cardiff and Vale UHB",26,2052,46703,4,3,1,0,42,0.000086,false,false,1
+"Cardiff and Vale UHB",27,2053,47082,24849,14276,250,284,365,0.527781,true,true,3
+"Cardiff and Vale UHB",28,2054,46732,21893,12169,218,317,365,0.468480,true,true,3
+"Cardiff and Vale UHB",29,2055,46709,23746,13509,240,298,365,0.508382,true,true,2
+"Cardiff and Vale UHB",30,2056,46677,7859,3466,178,362,365,0.168370,true,true,1
+"Cardiff and Vale UHB",31,2057,46834,24960,14503,233,295,365,0.532946,true,true,2
+"Cardiff and Vale UHB",32,2058,46786,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",33,2059,46950,7603,3391,166,362,365,0.161938,true,true,1
+"Cardiff and Vale UHB",34,2060,46616,2,2,1,0,13,0.000043,false,false,1
+"Cardiff and Vale UHB",35,2061,46652,24622,14324,235,277,365,0.527780,true,true,3
+"Cardiff and Vale UHB",36,2062,46627,23219,13141,238,295,365,0.497973,true,true,1
+"Cardiff and Vale UHB",37,2063,46538,23077,13060,227,287,365,0.495874,true,true,3
+"Cardiff and Vale UHB",38,2064,46766,21982,12153,221,303,365,0.470042,true,true,3
+"Cardiff and Vale UHB",39,2065,46626,18267,9569,231,336,365,0.391777,true,true,1
+"Cardiff and Vale UHB",40,2066,46582,23513,13574,216,301,365,0.504766,true,true,1
+"Cardiff and Vale UHB",41,2067,46918,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",42,2068,46606,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",43,2069,46820,25552,15027,249,267,365,0.545750,true,true,2
+"Cardiff and Vale UHB",44,2070,46832,24291,14028,229,274,365,0.518684,true,true,3
+"Cardiff and Vale UHB",45,2071,46745,3,1,1,0,16,0.000064,false,false,2
+"Cardiff and Vale UHB",46,2072,46961,22670,12414,241,317,365,0.482741,true,true,1
+"Cardiff and Vale UHB",47,2073,46687,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",48,2074,46691,8,6,2,46,56,0.000171,false,false,3
+"Cardiff and Vale UHB",49,2075,46439,24797,14619,227,266,365,0.533969,true,true,3
+"Cardiff and Vale UHB",50,2076,46576,10,8,1,0,53,0.000215,false,false,1
+"Cardiff and Vale UHB",51,2077,46590,20555,11012,228,326,365,0.441189,true,true,1
+"Cardiff and Vale UHB",52,2078,46714,21327,11722,227,319,365,0.456544,true,true,1
+"Cardiff and Vale UHB",53,2079,47051,25421,14828,235,270,365,0.540286,true,true,2
+"Cardiff and Vale UHB",54,2080,46657,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",55,2081,46843,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",56,2082,47004,3,3,1,0,25,0.000064,false,false,1
+"Cardiff and Vale UHB",57,2083,46637,25154,14778,248,260,365,0.539357,true,true,4
+"Cardiff and Vale UHB",58,2084,46590,25251,15009,218,265,365,0.541983,true,true,5
+"Cardiff and Vale UHB",59,2085,47112,23429,13119,238,294,365,0.497304,true,true,3
+"Cardiff and Vale UHB",60,2086,46408,1,0,1,0,0,0.000022,false,false,0
+"Cardiff and Vale UHB",61,2087,46425,21337,11746,204,311,365,0.459602,true,true,1
+"Cardiff and Vale UHB",62,2088,46954,23847,13555,241,318,365,0.507880,true,true,2
+"Cardiff and Vale UHB",63,2089,46487,14968,7357,250,348,365,0.321982,true,true,2
+"Cardiff and Vale UHB",64,2090,46911,25089,14636,232,257,365,0.534821,true,true,2
+"Cardiff and Vale UHB",65,2091,46534,24421,14180,236,272,365,0.524799,true,true,4
+"Cardiff and Vale UHB",66,2092,46271,1,1,1,0,0,0.000022,false,false,0
+"Cardiff and Vale UHB",67,2093,46635,23272,13359,234,290,365,0.499024,true,true,2
+"Cardiff and Vale UHB",68,2094,46579,9,6,1,0,69,0.000193,false,false,2
+"Cardiff and Vale UHB",69,2095,46903,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",70,2096,46971,24991,14565,245,296,365,0.532052,true,true,3
+"Cardiff and Vale UHB",71,2097,46493,23913,13688,226,295,365,0.514335,true,true,2
+"Cardiff and Vale UHB",72,2098,46361,24609,14689,231,238,365,0.530813,true,true,3
+"Cardiff and Vale UHB",73,2099,46500,1,0,1,0,0,0.000022,false,false,0
+"Cardiff and Vale UHB",74,2100,47022,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",75,2101,46900,21116,11363,232,330,365,0.450235,true,true,1
+"Cardiff and Vale UHB",76,2102,46705,13534,6245,248,365,365,0.289776,true,true,1
+"Cardiff and Vale UHB",77,2103,46646,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",78,2104,46834,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",79,2105,46684,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",80,2106,46678,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",81,2107,46467,24867,14741,230,256,365,0.535154,true,true,2
+"Cardiff and Vale UHB",82,2108,46681,16683,8501,227,353,365,0.357383,true,true,2
+"Cardiff and Vale UHB",83,2109,46708,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",84,2110,46647,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",85,2111,46704,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",86,2112,46382,1,1,1,0,0,0.000022,false,false,0
+"Cardiff and Vale UHB",87,2113,46684,25805,15473,233,232,365,0.552759,true,true,4
+"Cardiff and Vale UHB",88,2114,46319,2,2,1,0,12,0.000043,false,false,1
+"Cardiff and Vale UHB",89,2115,46729,25431,14826,241,264,365,0.544223,true,true,2
+"Cardiff and Vale UHB",90,2116,46643,7981,3507,184,363,365,0.171108,true,true,1
+"Cardiff and Vale UHB",91,2117,46592,24807,14602,247,267,365,0.532430,true,true,1
+"Cardiff and Vale UHB",92,2118,46929,25979,15435,238,253,365,0.553581,true,true,5
+"Cardiff and Vale UHB",93,2119,46601,25514,15167,247,256,365,0.547499,true,true,2
+"Cardiff and Vale UHB",94,2120,46635,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",95,2121,46572,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",96,2122,46475,2,2,1,0,17,0.000043,false,false,1
+"Cardiff and Vale UHB",97,2123,46535,19481,10311,234,331,365,0.418631,true,true,1
+"Cardiff and Vale UHB",98,2124,46819,2,1,1,0,15,0.000043,false,false,1
+"Cardiff and Vale UHB",99,2125,46759,23947,13928,234,300,365,0.512137,true,true,2
+"Cardiff and Vale UHB",100,2126,46477,20482,11134,217,324,365,0.440691,true,true,2
+"Cardiff and Vale UHB",101,2127,46684,24179,14081,237,280,365,0.517929,true,true,1
+"Cardiff and Vale UHB",102,2128,46538,2,1,1,0,17,0.000043,false,false,1
+"Cardiff and Vale UHB",103,2129,46844,3,1,1,0,29,0.000064,false,false,1
+"Cardiff and Vale UHB",104,2130,46846,3,2,1,0,32,0.000064,false,false,1
+"Cardiff and Vale UHB",105,2131,46718,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",106,2132,46708,25450,15049,250,271,365,0.544875,true,true,2
+"Cardiff and Vale UHB",107,2133,46690,4,3,1,0,45,0.000086,false,false,1
+"Cardiff and Vale UHB",108,2134,46563,24875,14864,242,258,365,0.534222,true,true,5
+"Cardiff and Vale UHB",109,2135,46564,25078,14615,227,268,365,0.538571,true,true,1
+"Cardiff and Vale UHB",110,2136,46871,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",111,2137,46728,19240,10165,228,332,365,0.411745,true,true,1
+"Cardiff and Vale UHB",112,2138,46525,23355,13382,218,289,365,0.501988,true,true,2
+"Cardiff and Vale UHB",113,2139,46278,3,1,1,0,28,0.000065,false,false,1
+"Cardiff and Vale UHB",114,2140,46575,13999,6757,202,360,365,0.300569,true,true,2
+"Cardiff and Vale UHB",115,2141,46608,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",116,2142,46591,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",117,2143,46945,25053,14658,235,263,365,0.533667,true,true,2
+"Cardiff and Vale UHB",118,2144,46809,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",119,2145,46808,25849,15292,240,252,365,0.552235,true,true,4
+"Cardiff and Vale UHB",120,2146,47102,23249,13070,230,308,365,0.493588,true,true,2
+"Cardiff and Vale UHB",121,2147,46997,25655,15179,223,255,365,0.545886,true,true,5
+"Cardiff and Vale UHB",122,2148,46580,22135,12336,225,302,365,0.475204,true,true,4
+"Cardiff and Vale UHB",123,2149,46703,25065,14855,238,279,365,0.536689,true,true,1
+"Cardiff and Vale UHB",124,2150,46805,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",125,2151,46716,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",126,2152,46849,22245,12218,243,318,365,0.474823,true,true,2
+"Cardiff and Vale UHB",127,2153,46613,23108,13158,224,277,365,0.495742,true,true,3
+"Cardiff and Vale UHB",128,2154,46575,6,4,1,0,62,0.000129,false,false,1
+"Cardiff and Vale UHB",129,2155,46717,23554,13546,239,299,365,0.504185,true,true,1
+"Cardiff and Vale UHB",130,2156,46846,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",131,2157,46642,2,2,1,0,16,0.000043,false,false,1
+"Cardiff and Vale UHB",132,2158,47195,25812,15098,237,270,365,0.546922,true,true,4
+"Cardiff and Vale UHB",133,2159,46859,19786,10551,233,322,365,0.422245,true,true,2
+"Cardiff and Vale UHB",134,2160,46737,23547,13478,230,292,365,0.503819,true,true,4
+"Cardiff and Vale UHB",135,2161,46457,18399,9566,224,347,365,0.396044,true,true,1
+"Cardiff and Vale UHB",136,2162,46605,24868,14488,221,266,365,0.533591,true,true,2
+"Cardiff and Vale UHB",137,2163,46567,19234,9948,242,337,365,0.413039,true,true,2
+"Cardiff and Vale UHB",138,2164,46870,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",139,2165,46739,24686,14222,229,276,365,0.528167,true,true,1
+"Cardiff and Vale UHB",140,2166,46837,15873,7766,239,354,365,0.338899,true,true,1
+"Cardiff and Vale UHB",141,2167,46353,21558,11811,230,320,365,0.465083,true,true,1
+"Cardiff and Vale UHB",142,2168,46589,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",143,2169,46701,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",144,2170,46530,20727,10986,232,334,365,0.445455,true,true,2
+"Cardiff and Vale UHB",145,2171,46718,24078,13771,232,293,365,0.515390,true,true,1
+"Cardiff and Vale UHB",146,2172,47061,24993,14525,245,287,365,0.531077,true,true,1
+"Cardiff and Vale UHB",147,2173,46663,21828,12060,243,316,365,0.467780,true,true,2
+"Cardiff and Vale UHB",148,2174,46744,25141,14814,249,284,365,0.537844,true,true,3
+"Cardiff and Vale UHB",149,2175,46652,20965,11426,239,325,365,0.449391,true,true,2
+"Cardiff and Vale UHB",150,2176,46822,22305,12460,230,303,365,0.476379,true,true,1
+"Cardiff and Vale UHB",151,2177,46746,24984,14694,244,270,365,0.534463,true,true,2
+"Cardiff and Vale UHB",152,2178,46543,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",153,2179,46869,14,9,2,42,68,0.000299,false,false,2
+"Cardiff and Vale UHB",154,2180,46777,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",155,2181,46222,22980,13120,214,288,365,0.497166,true,true,2
+"Cardiff and Vale UHB",156,2182,46856,23572,13493,229,290,365,0.503073,true,true,1
+"Cardiff and Vale UHB",157,2183,46918,20376,10669,245,340,365,0.434290,true,true,2
+"Cardiff and Vale UHB",158,2184,47016,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",159,2185,46829,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",160,2186,46793,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",161,2187,46974,2,1,1,0,14,0.000043,false,false,1
+"Cardiff and Vale UHB",162,2188,46802,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",163,2189,46512,1,0,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",164,2190,46619,15156,7376,209,364,365,0.325103,true,true,3
+"Cardiff and Vale UHB",165,2191,46618,25386,14942,247,252,365,0.544554,true,true,1
+"Cardiff and Vale UHB",166,2192,46772,25115,14786,227,292,365,0.536967,true,true,1
+"Cardiff and Vale UHB",167,2193,46742,25648,14990,253,278,365,0.548714,true,true,1
+"Cardiff and Vale UHB",168,2194,46497,1,1,1,0,0,0.000022,false,false,0
+"Cardiff and Vale UHB",169,2195,46706,25034,14723,232,264,365,0.535991,true,true,5
+"Cardiff and Vale UHB",170,2196,46603,10,7,1,0,69,0.000215,false,false,1
+"Cardiff and Vale UHB",171,2197,46352,6,3,1,0,73,0.000129,false,false,1
+"Cardiff and Vale UHB",172,2198,46741,23176,13100,218,293,365,0.495839,true,true,4
+"Cardiff and Vale UHB",173,2199,46689,3,3,1,0,25,0.000064,false,false,1
+"Cardiff and Vale UHB",174,2200,46377,7,5,1,0,35,0.000151,false,false,1
+"Cardiff and Vale UHB",175,2201,46682,2,0,1,0,13,0.000043,false,false,1
+"Cardiff and Vale UHB",176,2202,46752,22699,12425,242,307,365,0.485519,true,true,1
+"Cardiff and Vale UHB",177,2203,46635,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",178,2204,46509,5,4,1,0,61,0.000108,false,false,1
+"Cardiff and Vale UHB",179,2205,46726,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",180,2206,46641,23123,12787,236,321,365,0.495766,true,true,1
+"Cardiff and Vale UHB",181,2207,46758,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",182,2208,46317,1,0,1,0,0,0.000022,false,false,0
+"Cardiff and Vale UHB",183,2209,46453,23803,13868,254,292,365,0.512410,true,true,2
+"Cardiff and Vale UHB",184,2210,46568,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",185,2211,46622,2,1,1,0,15,0.000043,false,false,1
+"Cardiff and Vale UHB",186,2212,46648,25001,14694,239,274,365,0.535950,true,true,1
+"Cardiff and Vale UHB",187,2213,46832,23318,13016,251,312,365,0.497907,true,true,1
+"Cardiff and Vale UHB",188,2214,46581,2,1,1,0,14,0.000043,false,false,1
+"Cardiff and Vale UHB",189,2215,46721,24225,13752,237,285,365,0.518503,true,true,2
+"Cardiff and Vale UHB",190,2216,46646,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",191,2217,46410,2,0,1,0,15,0.000043,false,false,1
+"Cardiff and Vale UHB",192,2218,46738,24058,13923,230,290,365,0.514742,true,true,3
+"Cardiff and Vale UHB",193,2219,46794,1,1,1,0,0,0.000021,false,false,0
+"Cardiff and Vale UHB",194,2220,46480,2,1,1,0,10,0.000043,false,false,1
+"Cardiff and Vale UHB",195,2221,46689,13664,6581,229,362,365,0.292660,true,true,1
+"Cardiff and Vale UHB",196,2222,46886,26393,15630,241,266,365,0.562919,true,true,1
+"Cardiff and Vale UHB",197,2223,46741,23863,13683,218,292,365,0.510537,true,true,5
+"Cardiff and Vale UHB",198,2224,46679,24188,13642,242,296,365,0.518177,true,true,2
+"Cardiff and Vale UHB",199,2225,46729,23359,13143,242,312,365,0.499882,true,true,2
+"Cwm Taf Morgannwg UHB",0,2026,34089,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",1,2027,34208,733,338,19,350,365,0.021428,false,true,1
+"Cwm Taf Morgannwg UHB",2,2028,34158,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",3,2029,34270,2,2,1,0,11,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",4,2030,34229,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",5,2031,33980,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",6,2032,34203,807,380,21,364,365,0.023594,false,true,2
+"Cwm Taf Morgannwg UHB",7,2033,33940,4652,2266,73,349,365,0.137065,true,true,2
+"Cwm Taf Morgannwg UHB",8,2034,33913,2,2,1,0,10,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",9,2035,34304,10053,5396,106,347,365,0.293056,true,true,3
+"Cwm Taf Morgannwg UHB",10,2036,34091,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",11,2037,34351,8037,4132,99,342,365,0.233967,true,true,3
+"Cwm Taf Morgannwg UHB",12,2038,34197,4,1,1,0,44,0.000117,false,false,1
+"Cwm Taf Morgannwg UHB",13,2039,33862,3,2,1,0,13,0.000089,false,false,2
+"Cwm Taf Morgannwg UHB",14,2040,34150,1397,630,33,365,365,0.040908,false,true,1
+"Cwm Taf Morgannwg UHB",15,2041,34275,8069,4048,111,362,365,0.235419,true,true,1
+"Cwm Taf Morgannwg UHB",16,2042,34231,3062,1464,57,356,365,0.089451,true,true,1
+"Cwm Taf Morgannwg UHB",17,2043,34294,9631,5091,110,353,365,0.280836,true,true,1
+"Cwm Taf Morgannwg UHB",18,2044,34215,9198,4973,96,351,365,0.268829,true,true,3
+"Cwm Taf Morgannwg UHB",19,2045,34036,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",20,2046,34337,8364,4412,97,336,365,0.243586,true,true,1
+"Cwm Taf Morgannwg UHB",21,2047,34217,4998,2378,89,359,365,0.146068,true,true,1
+"Cwm Taf Morgannwg UHB",22,2048,33974,3,1,1,0,33,0.000088,false,false,1
+"Cwm Taf Morgannwg UHB",23,2049,34297,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",24,2050,33866,7,5,1,0,58,0.000207,false,false,2
+"Cwm Taf Morgannwg UHB",25,2051,34086,2,1,1,0,15,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",26,2052,34250,2,2,1,0,17,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",27,2053,34378,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",28,2054,34436,2,2,1,0,10,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",29,2055,34346,2,1,1,0,14,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",30,2056,34197,3,1,1,0,14,0.000088,false,false,2
+"Cwm Taf Morgannwg UHB",31,2057,34037,2,2,1,0,15,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",32,2058,33956,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",33,2059,34376,7452,3748,106,365,365,0.216779,true,true,2
+"Cwm Taf Morgannwg UHB",34,2060,34247,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",35,2061,34353,4107,2063,62,353,365,0.119553,true,true,3
+"Cwm Taf Morgannwg UHB",36,2062,34361,2,2,1,0,11,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",37,2063,34386,2,2,1,0,16,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",38,2064,34303,10095,5563,94,304,365,0.294289,true,true,2
+"Cwm Taf Morgannwg UHB",39,2065,34273,9747,5301,95,353,365,0.284393,true,true,4
+"Cwm Taf Morgannwg UHB",40,2066,33993,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",41,2067,34296,3,1,1,0,28,0.000087,false,false,1
+"Cwm Taf Morgannwg UHB",42,2068,34175,2,1,1,0,13,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",43,2069,34209,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",44,2070,34347,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",45,2071,34035,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",46,2072,34400,9462,5053,107,318,365,0.275058,true,true,2
+"Cwm Taf Morgannwg UHB",47,2073,34441,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",48,2074,34168,1127,546,25,357,365,0.032984,false,true,2
+"Cwm Taf Morgannwg UHB",49,2075,34039,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",50,2076,33992,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",51,2077,34097,33,24,2,30,115,0.000968,false,false,2
+"Cwm Taf Morgannwg UHB",52,2078,34150,10609,5740,110,313,365,0.310659,true,true,5
+"Cwm Taf Morgannwg UHB",53,2079,34155,2321,1099,48,364,365,0.067955,true,true,1
+"Cwm Taf Morgannwg UHB",54,2080,34057,5550,2840,77,346,365,0.162962,true,true,2
+"Cwm Taf Morgannwg UHB",55,2081,34108,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",56,2082,34275,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",57,2083,34307,1652,769,38,365,365,0.048153,false,true,1
+"Cwm Taf Morgannwg UHB",58,2084,34176,2,2,1,0,10,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",59,2085,34347,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",60,2086,34228,4,2,1,0,20,0.000117,false,false,2
+"Cwm Taf Morgannwg UHB",61,2087,33754,9328,5036,81,331,365,0.276352,true,true,3
+"Cwm Taf Morgannwg UHB",62,2088,34310,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",63,2089,34153,1063,472,29,363,365,0.031125,false,true,1
+"Cwm Taf Morgannwg UHB",64,2090,34460,7,4,1,0,43,0.000203,false,false,3
+"Cwm Taf Morgannwg UHB",65,2091,34413,3399,1613,63,363,365,0.098771,true,true,1
+"Cwm Taf Morgannwg UHB",66,2092,34224,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",67,2093,34376,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",68,2094,34103,3,2,1,0,17,0.000088,false,false,2
+"Cwm Taf Morgannwg UHB",69,2095,34008,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",70,2096,34433,3,2,1,0,27,0.000087,false,false,1
+"Cwm Taf Morgannwg UHB",71,2097,34214,10381,5805,98,288,365,0.303414,true,true,2
+"Cwm Taf Morgannwg UHB",72,2098,33976,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",73,2099,34333,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",74,2100,34490,1285,596,31,364,365,0.037257,false,true,3
+"Cwm Taf Morgannwg UHB",75,2101,34228,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",76,2102,34449,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",77,2103,34465,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",78,2104,34287,2,0,1,0,11,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",79,2105,34072,2,1,1,0,15,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",80,2106,34395,10282,5549,98,318,365,0.298939,true,true,1
+"Cwm Taf Morgannwg UHB",81,2107,34070,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",82,2108,34207,5575,2756,82,355,365,0.162978,true,true,2
+"Cwm Taf Morgannwg UHB",83,2109,34171,9058,4660,118,325,365,0.265079,true,true,2
+"Cwm Taf Morgannwg UHB",84,2110,34153,1296,571,44,364,365,0.037947,false,true,1
+"Cwm Taf Morgannwg UHB",85,2111,34177,4552,2078,83,365,365,0.133189,true,true,1
+"Cwm Taf Morgannwg UHB",86,2112,34152,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",87,2113,34240,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",88,2114,34327,11,7,1,0,95,0.000320,false,false,1
+"Cwm Taf Morgannwg UHB",89,2115,34152,6724,3456,106,346,365,0.196885,true,true,1
+"Cwm Taf Morgannwg UHB",90,2116,34531,968,409,30,365,365,0.028033,false,true,1
+"Cwm Taf Morgannwg UHB",91,2117,33990,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",92,2118,34081,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",93,2119,33950,7205,3755,86,363,365,0.212224,true,true,2
+"Cwm Taf Morgannwg UHB",94,2120,34311,6586,3392,87,348,365,0.191950,true,true,1
+"Cwm Taf Morgannwg UHB",95,2121,34137,2,2,1,0,14,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",96,2122,34249,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",97,2123,34229,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",98,2124,34151,2,2,1,0,12,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",99,2125,34368,7532,3790,112,344,365,0.219157,true,true,3
+"Cwm Taf Morgannwg UHB",100,2126,34292,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",101,2127,34074,7752,3945,102,347,365,0.227505,true,true,2
+"Cwm Taf Morgannwg UHB",102,2128,34225,1771,841,36,360,365,0.051746,true,true,1
+"Cwm Taf Morgannwg UHB",103,2129,34107,3110,1463,73,364,365,0.091184,true,true,1
+"Cwm Taf Morgannwg UHB",104,2130,34207,2359,1117,50,363,365,0.068962,true,true,3
+"Cwm Taf Morgannwg UHB",105,2131,34434,6591,3360,98,363,365,0.191410,true,true,4
+"Cwm Taf Morgannwg UHB",106,2132,34402,10396,5638,94,306,365,0.302192,true,true,3
+"Cwm Taf Morgannwg UHB",107,2133,34279,9,4,2,42,58,0.000263,false,false,1
+"Cwm Taf Morgannwg UHB",108,2134,34079,2,1,1,0,14,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",109,2135,34197,15,5,2,112,127,0.000439,false,false,2
+"Cwm Taf Morgannwg UHB",110,2136,34272,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",111,2137,34186,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",112,2138,34169,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",113,2139,34117,7995,4175,96,357,365,0.234341,true,true,2
+"Cwm Taf Morgannwg UHB",114,2140,34243,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",115,2141,34138,3,2,1,0,16,0.000088,false,false,2
+"Cwm Taf Morgannwg UHB",116,2142,34028,8067,4267,90,347,365,0.237069,true,true,2
+"Cwm Taf Morgannwg UHB",117,2143,34185,6445,3106,102,356,365,0.188533,true,true,1
+"Cwm Taf Morgannwg UHB",118,2144,34240,4599,2237,77,357,365,0.134317,true,true,3
+"Cwm Taf Morgannwg UHB",119,2145,34171,4,2,1,0,25,0.000117,false,false,1
+"Cwm Taf Morgannwg UHB",120,2146,34100,6834,3522,97,351,365,0.200411,true,true,1
+"Cwm Taf Morgannwg UHB",121,2147,34224,9085,4894,94,322,365,0.265457,true,true,3
+"Cwm Taf Morgannwg UHB",122,2148,34256,10941,6004,110,323,365,0.319389,true,true,2
+"Cwm Taf Morgannwg UHB",123,2149,34214,10927,5902,104,290,365,0.319372,true,true,2
+"Cwm Taf Morgannwg UHB",124,2150,34160,9210,4891,93,324,365,0.269614,true,true,2
+"Cwm Taf Morgannwg UHB",125,2151,34328,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",126,2152,34117,5703,2854,83,353,365,0.167160,true,true,1
+"Cwm Taf Morgannwg UHB",127,2153,34342,5631,2813,79,363,365,0.163968,true,true,1
+"Cwm Taf Morgannwg UHB",128,2154,33911,7,2,2,25,25,0.000206,false,false,3
+"Cwm Taf Morgannwg UHB",129,2155,34171,2,1,1,0,14,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",130,2156,34275,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",131,2157,34105,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",132,2158,34051,8,4,1,0,43,0.000235,false,false,2
+"Cwm Taf Morgannwg UHB",133,2159,34121,11727,6573,99,286,365,0.343689,true,true,1
+"Cwm Taf Morgannwg UHB",134,2160,34203,2,2,1,0,13,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",135,2161,33985,430,195,13,356,365,0.012653,false,true,1
+"Cwm Taf Morgannwg UHB",136,2162,34112,3,2,1,0,14,0.000088,false,false,2
+"Cwm Taf Morgannwg UHB",137,2163,34293,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",138,2164,34196,7033,3581,95,349,365,0.205667,true,true,2
+"Cwm Taf Morgannwg UHB",139,2165,34276,4,2,1,0,30,0.000117,false,false,1
+"Cwm Taf Morgannwg UHB",140,2166,34423,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",141,2167,34194,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",142,2168,34022,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",143,2169,34262,9849,5323,91,328,365,0.287461,true,true,1
+"Cwm Taf Morgannwg UHB",144,2170,34128,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",145,2171,33918,3,1,1,0,13,0.000088,false,false,2
+"Cwm Taf Morgannwg UHB",146,2172,34409,3,2,1,0,22,0.000087,false,false,1
+"Cwm Taf Morgannwg UHB",147,2173,34145,3,1,1,0,17,0.000088,false,false,2
+"Cwm Taf Morgannwg UHB",148,2174,34190,9031,4745,92,321,365,0.264142,true,true,3
+"Cwm Taf Morgannwg UHB",149,2175,34002,9378,4997,91,347,365,0.275807,true,true,1
+"Cwm Taf Morgannwg UHB",150,2176,34095,2,1,1,0,15,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",151,2177,34369,2,1,1,0,10,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",152,2178,34437,5251,2550,84,358,365,0.152481,true,true,1
+"Cwm Taf Morgannwg UHB",153,2179,34229,10620,5835,101,330,365,0.310263,true,true,2
+"Cwm Taf Morgannwg UHB",154,2180,34141,2,0,1,0,15,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",155,2181,34146,6878,3490,95,364,365,0.201429,true,true,2
+"Cwm Taf Morgannwg UHB",156,2182,34133,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",157,2183,34062,9628,5114,103,319,365,0.282661,true,true,3
+"Cwm Taf Morgannwg UHB",158,2184,34149,11085,6173,93,320,365,0.324607,true,true,3
+"Cwm Taf Morgannwg UHB",159,2185,34427,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",160,2186,34489,2,0,1,0,14,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",161,2187,34337,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",162,2188,34405,6241,3116,91,355,365,0.181398,true,true,1
+"Cwm Taf Morgannwg UHB",163,2189,33953,2,0,1,0,17,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",164,2190,34213,9829,5182,102,351,365,0.287288,true,true,1
+"Cwm Taf Morgannwg UHB",165,2191,34482,51,32,3,54,175,0.001479,false,false,3
+"Cwm Taf Morgannwg UHB",166,2192,34300,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",167,2193,34278,2,2,1,0,14,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",168,2194,34101,5663,2838,88,364,365,0.166066,true,true,1
+"Cwm Taf Morgannwg UHB",169,2195,34177,7690,4031,96,359,365,0.225005,true,true,3
+"Cwm Taf Morgannwg UHB",170,2196,34281,3,2,1,0,16,0.000088,false,false,2
+"Cwm Taf Morgannwg UHB",171,2197,33866,1,0,1,0,0,0.000030,false,false,0
+"Cwm Taf Morgannwg UHB",172,2198,34035,2,1,1,0,17,0.000059,false,false,1
+"Cwm Taf Morgannwg UHB",173,2199,34258,2,2,1,0,17,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",174,2200,34279,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",175,2201,34095,5850,2892,83,365,365,0.171579,true,true,5
+"Cwm Taf Morgannwg UHB",176,2202,34135,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",177,2203,34313,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",178,2204,34109,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",179,2205,34412,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",180,2206,34234,2,1,1,0,16,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",181,2207,34333,6,3,1,0,43,0.000175,false,false,2
+"Cwm Taf Morgannwg UHB",182,2208,33957,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",183,2209,34170,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",184,2210,34550,9278,4787,105,349,365,0.268538,true,true,2
+"Cwm Taf Morgannwg UHB",185,2211,34222,2,0,1,0,13,0.000058,false,false,1
+"Cwm Taf Morgannwg UHB",186,2212,33959,4,2,1,0,25,0.000118,false,false,2
+"Cwm Taf Morgannwg UHB",187,2213,34401,11468,6460,105,298,365,0.333362,true,true,3
+"Cwm Taf Morgannwg UHB",188,2214,34058,1,0,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",189,2215,34291,1590,714,38,365,365,0.046368,false,true,2
+"Cwm Taf Morgannwg UHB",190,2216,34134,5,1,1,0,47,0.000146,false,false,1
+"Cwm Taf Morgannwg UHB",191,2217,34195,5,3,1,0,59,0.000146,false,false,1
+"Cwm Taf Morgannwg UHB",192,2218,34136,6062,3008,89,359,365,0.177584,true,true,1
+"Cwm Taf Morgannwg UHB",193,2219,34113,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",194,2220,34132,3,3,1,0,29,0.000088,false,false,1
+"Cwm Taf Morgannwg UHB",195,2221,34229,1,1,1,0,0,0.000029,false,false,0
+"Cwm Taf Morgannwg UHB",196,2222,34249,4060,1985,72,357,365,0.118544,true,true,2
+"Cwm Taf Morgannwg UHB",197,2223,34142,11216,6182,101,313,365,0.328510,true,true,2
+"Cwm Taf Morgannwg UHB",198,2224,33872,1,1,1,0,0,0.000030,false,false,0
+"Cwm Taf Morgannwg UHB",199,2225,34379,1,0,1,0,0,0.000029,false,false,0
+"Hywel Dda UHB",0,2026,28150,13,7,2,45,95,0.000462,false,false,1
+"Hywel Dda UHB",1,2027,28365,13397,7880,120,280,365,0.472307,true,true,2
+"Hywel Dda UHB",2,2028,28490,9,6,2,29,54,0.000316,false,false,3
+"Hywel Dda UHB",3,2029,28388,11840,6587,122,312,365,0.417078,true,true,1
+"Hywel Dda UHB",4,2030,28468,11396,6206,122,318,365,0.400309,true,true,1
+"Hywel Dda UHB",5,2031,28404,9254,4739,118,342,365,0.325799,true,true,2
+"Hywel Dda UHB",6,2032,28490,11559,6429,120,323,365,0.405721,true,true,2
+"Hywel Dda UHB",7,2033,28526,12220,6846,122,322,365,0.428381,true,true,1
+"Hywel Dda UHB",8,2034,28418,4603,2043,107,359,365,0.161975,true,true,4
+"Hywel Dda UHB",9,2035,28600,13368,7610,120,270,365,0.467413,true,true,2
+"Hywel Dda UHB",10,2036,28381,6,5,1,0,40,0.000211,false,false,2
+"Hywel Dda UHB",11,2037,28679,7924,3927,128,356,365,0.276300,true,true,1
+"Hywel Dda UHB",12,2038,28378,10664,5802,113,327,365,0.375784,true,true,3
+"Hywel Dda UHB",13,2039,28449,7739,3832,117,354,365,0.272031,true,true,2
+"Hywel Dda UHB",14,2040,28323,5,4,1,0,24,0.000177,false,false,2
+"Hywel Dda UHB",15,2041,28614,12975,7532,112,277,365,0.453449,true,true,2
+"Hywel Dda UHB",16,2042,28429,8611,4341,119,360,365,0.302895,true,true,3
+"Hywel Dda UHB",17,2043,28376,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",18,2044,28652,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",19,2045,28208,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",20,2046,28488,6942,3404,111,347,365,0.243682,true,true,2
+"Hywel Dda UHB",21,2047,28368,8653,4412,114,335,365,0.305027,true,true,1
+"Hywel Dda UHB",22,2048,28144,10,4,2,29,45,0.000355,false,false,2
+"Hywel Dda UHB",23,2049,28510,2852,1256,63,352,365,0.100035,true,true,3
+"Hywel Dda UHB",24,2050,28126,12768,7536,122,270,365,0.453957,true,true,2
+"Hywel Dda UHB",25,2051,28409,5,4,1,0,32,0.000176,false,false,3
+"Hywel Dda UHB",26,2052,28653,9342,4719,121,349,365,0.326039,true,true,2
+"Hywel Dda UHB",27,2053,28681,2,1,1,0,11,0.000070,false,false,1
+"Hywel Dda UHB",28,2054,28452,13,5,2,11,54,0.000457,false,false,3
+"Hywel Dda UHB",29,2055,28513,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",30,2056,28477,4626,2146,96,355,365,0.162447,true,true,3
+"Hywel Dda UHB",31,2057,28336,12483,7200,120,270,365,0.440535,true,true,1
+"Hywel Dda UHB",32,2058,28381,3,0,1,0,16,0.000106,false,false,2
+"Hywel Dda UHB",33,2059,28649,13147,7586,124,282,365,0.458899,true,true,1
+"Hywel Dda UHB",34,2060,28258,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",35,2061,28606,11795,6499,124,303,365,0.412326,true,true,2
+"Hywel Dda UHB",36,2062,28243,10126,5456,115,336,365,0.358531,true,true,1
+"Hywel Dda UHB",37,2063,28463,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",38,2064,28653,11920,6707,121,316,365,0.416012,true,true,1
+"Hywel Dda UHB",39,2065,28359,17,12,2,27,69,0.000599,false,false,2
+"Hywel Dda UHB",40,2066,28463,6295,2995,116,360,365,0.221164,true,true,4
+"Hywel Dda UHB",41,2067,28595,4854,2278,94,358,365,0.169750,true,true,1
+"Hywel Dda UHB",42,2068,28418,12851,7419,119,276,365,0.452213,true,true,2
+"Hywel Dda UHB",43,2069,28574,7562,3793,110,358,365,0.264646,true,true,2
+"Hywel Dda UHB",44,2070,28434,7431,3733,104,350,365,0.261342,true,true,2
+"Hywel Dda UHB",45,2071,28430,12800,7434,114,259,365,0.450229,true,true,3
+"Hywel Dda UHB",46,2072,28545,12719,7217,111,278,365,0.445577,true,true,5
+"Hywel Dda UHB",47,2073,28496,2,2,1,0,17,0.000070,false,false,1
+"Hywel Dda UHB",48,2074,28564,12974,7312,132,298,365,0.454208,true,true,1
+"Hywel Dda UHB",49,2075,28255,12040,6861,104,302,365,0.426119,true,true,4
+"Hywel Dda UHB",50,2076,28407,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",51,2077,28549,12667,7194,113,292,365,0.443693,true,true,3
+"Hywel Dda UHB",52,2078,28414,11125,6263,110,313,365,0.391532,true,true,1
+"Hywel Dda UHB",53,2079,28368,2,2,1,0,15,0.000071,false,false,1
+"Hywel Dda UHB",54,2080,28342,13177,7660,132,271,365,0.464928,true,true,2
+"Hywel Dda UHB",55,2081,28427,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",56,2082,28567,10577,5689,103,318,365,0.370252,true,true,2
+"Hywel Dda UHB",57,2083,28461,6,2,1,0,60,0.000211,false,false,1
+"Hywel Dda UHB",58,2084,28396,2,1,1,0,17,0.000070,false,false,1
+"Hywel Dda UHB",59,2085,28339,4,3,1,0,26,0.000141,false,false,1
+"Hywel Dda UHB",60,2086,28558,3048,1349,70,364,365,0.106730,true,true,2
+"Hywel Dda UHB",61,2087,28582,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",62,2088,28622,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",63,2089,28297,2,2,1,0,15,0.000071,false,false,1
+"Hywel Dda UHB",64,2090,28479,11695,6775,103,283,365,0.410653,true,true,3
+"Hywel Dda UHB",65,2091,28295,2,1,1,0,16,0.000071,false,false,1
+"Hywel Dda UHB",66,2092,28358,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",67,2093,28476,7,4,1,0,51,0.000246,false,false,1
+"Hywel Dda UHB",68,2094,28275,11364,6214,113,299,365,0.401910,true,true,1
+"Hywel Dda UHB",69,2095,28513,12195,6978,106,277,365,0.427700,true,true,2
+"Hywel Dda UHB",70,2096,28579,11727,6472,118,303,365,0.410336,true,true,1
+"Hywel Dda UHB",71,2097,28398,13062,7723,117,253,365,0.459962,true,true,4
+"Hywel Dda UHB",72,2098,28261,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",73,2099,28496,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",74,2100,28507,9785,5032,131,341,365,0.343249,true,true,3
+"Hywel Dda UHB",75,2101,28634,12131,6723,120,294,365,0.423657,true,true,2
+"Hywel Dda UHB",76,2102,28562,6294,3014,121,362,365,0.220363,true,true,4
+"Hywel Dda UHB",77,2103,28401,11115,6199,112,307,365,0.391359,true,true,3
+"Hywel Dda UHB",78,2104,28718,4,0,2,12,13,0.000139,false,false,3
+"Hywel Dda UHB",79,2105,28283,5,3,1,0,55,0.000177,false,false,1
+"Hywel Dda UHB",80,2106,28569,8679,4410,113,339,365,0.303791,true,true,1
+"Hywel Dda UHB",81,2107,28453,4,2,1,0,27,0.000141,false,false,2
+"Hywel Dda UHB",82,2108,28463,4,0,1,0,44,0.000141,false,false,1
+"Hywel Dda UHB",83,2109,28428,12286,6993,115,270,365,0.432180,true,true,2
+"Hywel Dda UHB",84,2110,28214,2,1,1,0,17,0.000071,false,false,1
+"Hywel Dda UHB",85,2111,28474,12259,6984,113,277,365,0.430533,true,true,1
+"Hywel Dda UHB",86,2112,28415,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",87,2113,28600,10084,5235,121,344,365,0.352587,true,true,1
+"Hywel Dda UHB",88,2114,28394,3,1,1,0,16,0.000106,false,false,2
+"Hywel Dda UHB",89,2115,28621,5,4,1,0,49,0.000175,false,false,1
+"Hywel Dda UHB",90,2116,28386,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",91,2117,28388,12535,7207,118,270,365,0.441560,true,true,2
+"Hywel Dda UHB",92,2118,28359,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",93,2119,28391,2851,1248,63,360,365,0.100419,true,true,1
+"Hywel Dda UHB",94,2120,28471,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",95,2121,28336,1110,535,28,359,365,0.039173,false,true,1
+"Hywel Dda UHB",96,2122,28422,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",97,2123,28230,4547,2136,82,339,365,0.161070,true,true,1
+"Hywel Dda UHB",98,2124,28661,2,2,1,0,10,0.000070,false,false,1
+"Hywel Dda UHB",99,2125,28457,10652,5615,123,309,365,0.374319,true,true,1
+"Hywel Dda UHB",100,2126,28336,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",101,2127,28482,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",102,2128,28698,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",103,2129,28577,8145,4086,116,340,365,0.285019,true,true,3
+"Hywel Dda UHB",104,2130,28502,12451,7147,121,281,365,0.436847,true,true,3
+"Hywel Dda UHB",105,2131,28663,12470,7008,120,290,365,0.435056,true,true,4
+"Hywel Dda UHB",106,2132,28580,11443,6472,113,297,365,0.400385,true,true,1
+"Hywel Dda UHB",107,2133,28348,12153,6792,125,305,365,0.428707,true,true,2
+"Hywel Dda UHB",108,2134,28535,2,2,1,0,15,0.000070,false,false,1
+"Hywel Dda UHB",109,2135,28348,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",110,2136,28731,2,2,1,0,15,0.000070,false,false,1
+"Hywel Dda UHB",111,2137,28495,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",112,2138,28439,9190,4823,110,352,365,0.323148,true,true,2
+"Hywel Dda UHB",113,2139,28542,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",114,2140,28328,11979,6716,120,301,365,0.422868,true,true,3
+"Hywel Dda UHB",115,2141,28504,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",116,2142,28271,17,11,3,41,58,0.000601,false,false,2
+"Hywel Dda UHB",117,2143,28914,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",118,2144,28529,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",119,2145,28541,13513,7911,121,272,365,0.473459,true,true,2
+"Hywel Dda UHB",120,2146,28541,11214,6162,115,322,365,0.392908,true,true,1
+"Hywel Dda UHB",121,2147,28567,4,2,1,0,17,0.000140,false,false,3
+"Hywel Dda UHB",122,2148,28607,2,1,1,0,15,0.000070,false,false,1
+"Hywel Dda UHB",123,2149,28502,8,5,2,51,67,0.000281,false,false,1
+"Hywel Dda UHB",124,2150,28438,13686,8095,115,265,365,0.481257,true,true,1
+"Hywel Dda UHB",125,2151,28358,13324,7798,124,267,365,0.469850,true,true,2
+"Hywel Dda UHB",126,2152,28579,11358,6150,122,338,365,0.397425,true,true,1
+"Hywel Dda UHB",127,2153,28445,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",128,2154,28431,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",129,2155,28412,2,1,1,0,15,0.000070,false,false,1
+"Hywel Dda UHB",130,2156,28742,13788,7922,130,269,365,0.479716,true,true,4
+"Hywel Dda UHB",131,2157,28386,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",132,2158,28607,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",133,2159,28775,12873,7286,131,300,365,0.447368,true,true,2
+"Hywel Dda UHB",134,2160,28600,2,1,1,0,15,0.000070,false,false,1
+"Hywel Dda UHB",135,2161,28189,8250,4080,111,350,365,0.292667,true,true,5
+"Hywel Dda UHB",136,2162,28352,12082,6840,118,293,365,0.426143,true,true,2
+"Hywel Dda UHB",137,2163,28601,5,1,1,0,40,0.000175,false,false,1
+"Hywel Dda UHB",138,2164,28726,13823,8108,129,278,365,0.481202,true,true,2
+"Hywel Dda UHB",139,2165,28371,7375,3622,110,353,365,0.259949,true,true,3
+"Hywel Dda UHB",140,2166,28665,12487,7188,127,299,365,0.435618,true,true,3
+"Hywel Dda UHB",141,2167,28356,3,1,1,0,26,0.000106,false,false,1
+"Hywel Dda UHB",142,2168,28293,12123,6884,109,291,365,0.428481,true,true,3
+"Hywel Dda UHB",143,2169,28466,13711,8141,130,258,365,0.481662,true,true,2
+"Hywel Dda UHB",144,2170,28362,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",145,2171,28218,7,4,1,0,42,0.000248,false,false,3
+"Hywel Dda UHB",146,2172,28440,12821,7421,132,278,365,0.450809,true,true,4
+"Hywel Dda UHB",147,2173,28634,11666,6375,132,319,365,0.407418,true,true,2
+"Hywel Dda UHB",148,2174,28498,11307,6212,111,305,365,0.396765,true,true,2
+"Hywel Dda UHB",149,2175,28180,10661,5964,104,312,365,0.378318,true,true,1
+"Hywel Dda UHB",150,2176,28563,13135,7698,103,246,365,0.459861,true,true,2
+"Hywel Dda UHB",151,2177,28529,2550,1161,55,357,365,0.089383,true,true,2
+"Hywel Dda UHB",152,2178,28458,3,1,1,0,28,0.000105,false,false,1
+"Hywel Dda UHB",153,2179,28551,13678,7968,123,247,365,0.479073,true,true,2
+"Hywel Dda UHB",154,2180,28194,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",155,2181,28268,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",156,2182,28584,13730,8093,118,227,365,0.480339,true,true,4
+"Hywel Dda UHB",157,2183,28393,3,1,1,0,25,0.000106,false,false,1
+"Hywel Dda UHB",158,2184,28578,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",159,2185,28526,12269,6896,123,281,365,0.430099,true,true,1
+"Hywel Dda UHB",160,2186,28675,13584,8011,121,236,365,0.473723,true,true,4
+"Hywel Dda UHB",161,2187,28610,2,2,1,0,10,0.000070,false,false,1
+"Hywel Dda UHB",162,2188,28699,13239,7641,115,274,365,0.461305,true,true,2
+"Hywel Dda UHB",163,2189,28287,12667,7275,115,292,365,0.447803,true,true,4
+"Hywel Dda UHB",164,2190,28270,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",165,2191,28441,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",166,2192,28350,12493,7222,131,280,365,0.440670,true,true,1
+"Hywel Dda UHB",167,2193,28482,4,2,1,0,22,0.000140,false,false,1
+"Hywel Dda UHB",168,2194,28532,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",169,2195,28590,14150,8343,123,245,365,0.494928,true,true,3
+"Hywel Dda UHB",170,2196,28506,13184,7623,132,284,365,0.462499,true,true,2
+"Hywel Dda UHB",171,2197,28377,10953,6085,108,287,365,0.385982,true,true,2
+"Hywel Dda UHB",172,2198,28579,12533,7207,123,281,365,0.438539,true,true,1
+"Hywel Dda UHB",173,2199,28440,12787,7393,118,264,365,0.449613,true,true,2
+"Hywel Dda UHB",174,2200,28475,13614,7918,120,249,365,0.478104,true,true,2
+"Hywel Dda UHB",175,2201,28281,856,382,25,364,365,0.030268,false,true,3
+"Hywel Dda UHB",176,2202,28162,1,1,1,0,0,0.000036,false,false,0
+"Hywel Dda UHB",177,2203,28304,9589,5060,124,331,365,0.338786,true,true,3
+"Hywel Dda UHB",178,2204,28501,9890,5140,117,336,365,0.347005,true,true,2
+"Hywel Dda UHB",179,2205,28610,6221,2981,109,365,365,0.217441,true,true,1
+"Hywel Dda UHB",180,2206,28503,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",181,2207,28523,13091,7552,116,266,365,0.458963,true,true,2
+"Hywel Dda UHB",182,2208,28329,12926,7612,109,275,365,0.456282,true,true,3
+"Hywel Dda UHB",183,2209,28254,8450,4282,125,363,365,0.299073,true,true,1
+"Hywel Dda UHB",184,2210,28613,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",185,2211,28500,2,0,1,0,17,0.000070,false,false,1
+"Hywel Dda UHB",186,2212,28408,2,2,1,0,13,0.000070,false,false,1
+"Hywel Dda UHB",187,2213,28532,11903,6682,110,299,365,0.417181,true,true,3
+"Hywel Dda UHB",188,2214,28604,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",189,2215,28678,6028,2901,105,359,365,0.210196,true,true,1
+"Hywel Dda UHB",190,2216,28303,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",191,2217,28463,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",192,2218,28420,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",193,2219,28615,1,0,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",194,2220,28206,2,1,1,0,11,0.000071,false,false,1
+"Hywel Dda UHB",195,2221,28366,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",196,2222,28546,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",197,2223,28826,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",198,2224,28222,1,1,1,0,0,0.000035,false,false,0
+"Hywel Dda UHB",199,2225,28556,1,1,1,0,0,0.000035,false,false,0
+"Powys Teaching UHB",0,2026,9454,1,0,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",1,2027,9625,1,1,1,0,0,0.000104,false,false,0
+"Powys Teaching UHB",2,2028,9382,3932,2244,45,281,365,0.419100,true,true,2
+"Powys Teaching UHB",3,2029,9456,1,1,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",4,2030,9456,3702,1991,43,315,365,0.391497,true,true,2
+"Powys Teaching UHB",5,2031,9473,3810,2176,43,308,365,0.402196,true,true,1
+"Powys Teaching UHB",6,2032,9503,4,3,1,0,38,0.000421,false,false,1
+"Powys Teaching UHB",7,2033,9452,4239,2502,43,234,365,0.448477,true,true,3
+"Powys Teaching UHB",8,2034,9321,1,0,1,0,0,0.000107,false,false,0
+"Powys Teaching UHB",9,2035,9502,2282,1051,52,356,365,0.240160,true,true,2
+"Powys Teaching UHB",10,2036,9529,4453,2654,44,229,365,0.467310,true,true,2
+"Powys Teaching UHB",11,2037,9456,17,7,2,48,90,0.001798,false,false,1
+"Powys Teaching UHB",12,2038,9552,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",13,2039,9541,4316,2559,48,287,365,0.452363,true,true,1
+"Powys Teaching UHB",14,2040,9395,3900,2267,43,285,365,0.415114,true,true,1
+"Powys Teaching UHB",15,2041,9577,1,1,1,0,0,0.000104,false,false,0
+"Powys Teaching UHB",16,2042,9537,1,0,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",17,2043,9394,1,0,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",18,2044,9604,4523,2606,47,273,365,0.470950,true,true,3
+"Powys Teaching UHB",19,2045,9382,1,1,1,0,0,0.000107,false,false,0
+"Powys Teaching UHB",20,2046,9528,3867,2171,47,289,365,0.405856,true,true,1
+"Powys Teaching UHB",21,2047,9405,4364,2607,45,260,365,0.464009,true,true,2
+"Powys Teaching UHB",22,2048,9551,10,7,3,17,51,0.001047,false,false,4
+"Powys Teaching UHB",23,2049,9451,5,3,1,0,39,0.000529,false,false,2
+"Powys Teaching UHB",24,2050,9485,3038,1563,45,332,365,0.320295,true,true,1
+"Powys Teaching UHB",25,2051,9392,4323,2611,38,215,365,0.460285,true,true,5
+"Powys Teaching UHB",26,2052,9598,1,0,1,0,0,0.000104,false,false,0
+"Powys Teaching UHB",27,2053,9383,3863,2150,40,315,365,0.411702,true,true,1
+"Powys Teaching UHB",28,2054,9278,1,1,1,0,0,0.000108,false,false,0
+"Powys Teaching UHB",29,2055,9608,4829,2896,49,174,365,0.502602,true,true,5
+"Powys Teaching UHB",30,2056,9457,4430,2644,43,266,365,0.468436,true,true,3
+"Powys Teaching UHB",31,2057,9617,4746,2869,52,209,365,0.493501,true,true,3
+"Powys Teaching UHB",32,2058,9416,1,0,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",33,2059,9558,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",34,2060,9375,22,15,2,40,163,0.002347,false,false,1
+"Powys Teaching UHB",35,2061,9694,1,1,1,0,0,0.000103,false,false,0
+"Powys Teaching UHB",36,2062,9379,4146,2446,42,215,365,0.442051,true,true,2
+"Powys Teaching UHB",37,2063,9369,4303,2550,42,225,365,0.459281,true,true,4
+"Powys Teaching UHB",38,2064,9475,3,3,1,0,28,0.000317,false,false,1
+"Powys Teaching UHB",39,2065,9487,2383,1113,40,351,365,0.251186,true,true,1
+"Powys Teaching UHB",40,2066,9392,3,3,1,0,29,0.000319,false,false,1
+"Powys Teaching UHB",41,2067,9552,4583,2728,50,289,365,0.479795,true,true,1
+"Powys Teaching UHB",42,2068,9582,4329,2580,39,243,365,0.451785,true,true,3
+"Powys Teaching UHB",43,2069,9444,4213,2468,54,274,365,0.446103,true,true,1
+"Powys Teaching UHB",44,2070,9518,4561,2682,39,245,365,0.479197,true,true,1
+"Powys Teaching UHB",45,2071,9676,5021,2982,49,205,365,0.518913,true,true,5
+"Powys Teaching UHB",46,2072,9566,1,0,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",47,2073,9566,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",48,2074,9633,1,0,1,0,0,0.000104,false,false,0
+"Powys Teaching UHB",49,2075,9424,3,1,1,0,17,0.000318,false,false,2
+"Powys Teaching UHB",50,2076,9381,3,2,1,0,28,0.000320,false,false,1
+"Powys Teaching UHB",51,2077,9569,4910,2902,55,243,365,0.513115,true,true,1
+"Powys Teaching UHB",52,2078,9534,4410,2626,49,283,365,0.462555,true,true,1
+"Powys Teaching UHB",53,2079,9500,4,2,1,0,31,0.000421,false,false,2
+"Powys Teaching UHB",54,2080,9480,4,2,1,0,17,0.000422,false,false,3
+"Powys Teaching UHB",55,2081,9394,1,0,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",56,2082,9437,4239,2367,43,289,365,0.449189,true,true,2
+"Powys Teaching UHB",57,2083,9672,3840,2175,44,312,365,0.397022,true,true,1
+"Powys Teaching UHB",58,2084,9546,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",59,2085,9547,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",60,2086,9502,4529,2737,52,226,365,0.476636,true,true,3
+"Powys Teaching UHB",61,2087,9499,3243,1730,39,319,365,0.341404,true,true,1
+"Powys Teaching UHB",62,2088,9559,4763,2805,52,225,365,0.498274,true,true,3
+"Powys Teaching UHB",63,2089,9464,3081,1554,38,359,365,0.325549,true,true,2
+"Powys Teaching UHB",64,2090,9476,4,2,1,0,22,0.000422,false,false,2
+"Powys Teaching UHB",65,2091,9577,1,1,1,0,0,0.000104,false,false,0
+"Powys Teaching UHB",66,2092,9565,4252,2461,42,283,365,0.444537,true,true,3
+"Powys Teaching UHB",67,2093,9530,1,0,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",68,2094,9512,4304,2486,46,269,365,0.452481,true,true,1
+"Powys Teaching UHB",69,2095,9563,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",70,2096,9517,4604,2747,44,252,365,0.483766,true,true,4
+"Powys Teaching UHB",71,2097,9579,4,2,1,0,21,0.000418,false,false,2
+"Powys Teaching UHB",72,2098,9468,1,1,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",73,2099,9507,1,0,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",74,2100,9409,4328,2573,44,224,365,0.459985,true,true,2
+"Powys Teaching UHB",75,2101,9513,12,7,2,14,76,0.001261,false,false,2
+"Powys Teaching UHB",76,2102,9569,4563,2697,47,260,365,0.476852,true,true,2
+"Powys Teaching UHB",77,2103,9638,5015,2932,50,194,365,0.520336,true,true,1
+"Powys Teaching UHB",78,2104,9520,4874,2932,54,233,365,0.511975,true,true,3
+"Powys Teaching UHB",79,2105,9534,2,2,1,0,12,0.000210,false,false,1
+"Powys Teaching UHB",80,2106,9445,3845,2203,45,299,365,0.407094,true,true,2
+"Powys Teaching UHB",81,2107,9512,4565,2625,42,261,365,0.479920,true,true,2
+"Powys Teaching UHB",82,2108,9595,2,1,1,0,13,0.000208,false,false,1
+"Powys Teaching UHB",83,2109,9414,4512,2665,43,244,365,0.479286,true,true,2
+"Powys Teaching UHB",84,2110,9540,4034,2282,45,295,365,0.422851,true,true,1
+"Powys Teaching UHB",85,2111,9513,3,1,1,0,17,0.000315,false,false,2
+"Powys Teaching UHB",86,2112,9518,4777,2856,45,220,365,0.501891,true,true,2
+"Powys Teaching UHB",87,2113,9460,1,0,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",88,2114,9672,1,1,1,0,0,0.000103,false,false,0
+"Powys Teaching UHB",89,2115,9556,1,0,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",90,2116,9550,7,5,2,60,75,0.000733,false,false,1
+"Powys Teaching UHB",91,2117,9464,3385,1801,42,329,365,0.357671,true,true,1
+"Powys Teaching UHB",92,2118,9608,4679,2723,51,229,364,0.486990,true,true,4
+"Powys Teaching UHB",93,2119,9402,1,0,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",94,2120,9409,2,0,1,0,11,0.000213,false,false,1
+"Powys Teaching UHB",95,2121,9496,1,0,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",96,2122,9385,2,1,1,0,13,0.000213,false,false,1
+"Powys Teaching UHB",97,2123,9562,1,0,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",98,2124,9454,1,0,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",99,2125,9557,4889,2908,45,210,365,0.511562,true,true,6
+"Powys Teaching UHB",100,2126,9396,1,1,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",101,2127,9507,4188,2361,44,296,365,0.440518,true,true,2
+"Powys Teaching UHB",102,2128,9417,4100,2408,44,242,365,0.435383,true,true,2
+"Powys Teaching UHB",103,2129,9473,4360,2519,47,274,365,0.460255,true,true,2
+"Powys Teaching UHB",104,2130,9555,1,0,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",105,2131,9459,4,3,1,0,37,0.000423,false,false,1
+"Powys Teaching UHB",106,2132,9511,2,0,1,0,16,0.000210,false,false,1
+"Powys Teaching UHB",107,2133,9521,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",108,2134,9455,4556,2632,51,288,365,0.481861,true,true,2
+"Powys Teaching UHB",109,2135,9529,4661,2788,43,215,364,0.489138,true,true,5
+"Powys Teaching UHB",110,2136,9551,3,1,1,0,33,0.000314,false,false,1
+"Powys Teaching UHB",111,2137,9707,4788,2783,54,302,365,0.493252,true,true,2
+"Powys Teaching UHB",112,2138,9470,4619,2787,53,225,364,0.487751,true,true,2
+"Powys Teaching UHB",113,2139,9504,4319,2572,43,260,365,0.454440,true,true,2
+"Powys Teaching UHB",114,2140,9387,4409,2647,45,256,365,0.469692,true,true,3
+"Powys Teaching UHB",115,2141,9475,4596,2739,50,228,365,0.485066,true,true,2
+"Powys Teaching UHB",116,2142,9507,4653,2796,45,226,365,0.489429,true,true,5
+"Powys Teaching UHB",117,2143,9502,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",118,2144,9469,4517,2701,51,235,365,0.477030,true,true,1
+"Powys Teaching UHB",119,2145,9521,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",120,2146,9426,7,3,1,0,70,0.000743,false,false,1
+"Powys Teaching UHB",121,2147,9455,3369,1775,48,353,365,0.356319,true,true,1
+"Powys Teaching UHB",122,2148,9527,4699,2792,49,240,365,0.493230,true,true,3
+"Powys Teaching UHB",123,2149,9463,4662,2844,46,218,365,0.492656,true,true,5
+"Powys Teaching UHB",124,2150,9441,4309,2554,50,240,365,0.456414,true,true,1
+"Powys Teaching UHB",125,2151,9389,1,0,1,0,0,0.000107,false,false,0
+"Powys Teaching UHB",126,2152,9550,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",127,2153,9558,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",128,2154,9396,4176,2404,41,259,365,0.444444,true,true,1
+"Powys Teaching UHB",129,2155,9373,1,1,1,0,0,0.000107,false,false,0
+"Powys Teaching UHB",130,2156,9425,1,0,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",131,2157,9630,1,1,1,0,0,0.000104,false,false,0
+"Powys Teaching UHB",132,2158,9543,11,6,1,0,70,0.001153,false,false,1
+"Powys Teaching UHB",133,2159,9546,4560,2716,41,193,365,0.477687,true,true,3
+"Powys Teaching UHB",134,2160,9446,1,1,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",135,2161,9379,9,4,2,44,72,0.000960,false,false,1
+"Powys Teaching UHB",136,2162,9556,5,4,2,16,29,0.000523,false,false,2
+"Powys Teaching UHB",137,2163,9490,4647,2749,47,267,365,0.489673,true,true,2
+"Powys Teaching UHB",138,2164,9504,3715,2032,43,320,365,0.390888,true,true,3
+"Powys Teaching UHB",139,2165,9435,4595,2684,51,190,365,0.487016,true,true,3
+"Powys Teaching UHB",140,2166,9550,4548,2651,46,277,365,0.476230,true,true,4
+"Powys Teaching UHB",141,2167,9469,4567,2698,45,197,365,0.482311,true,true,4
+"Powys Teaching UHB",142,2168,9478,2,1,1,0,14,0.000211,false,false,1
+"Powys Teaching UHB",143,2169,9509,2,0,1,0,14,0.000210,false,false,1
+"Powys Teaching UHB",144,2170,9488,1629,760,38,356,365,0.171691,true,true,1
+"Powys Teaching UHB",145,2171,9595,1,1,1,0,0,0.000104,false,false,0
+"Powys Teaching UHB",146,2172,9452,4584,2686,51,179,365,0.484977,true,true,3
+"Powys Teaching UHB",147,2173,9524,3557,1899,43,295,365,0.373478,true,true,2
+"Powys Teaching UHB",148,2174,9408,4323,2587,44,210,365,0.459503,true,true,2
+"Powys Teaching UHB",149,2175,9487,2,0,1,0,12,0.000211,false,false,1
+"Powys Teaching UHB",150,2176,9480,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",151,2177,9489,4,3,1,0,25,0.000422,false,false,2
+"Powys Teaching UHB",152,2178,9465,1874,849,40,358,365,0.197993,true,true,1
+"Powys Teaching UHB",153,2179,9614,4740,2833,50,246,365,0.493031,true,true,2
+"Powys Teaching UHB",154,2180,9447,4730,2788,53,230,365,0.500688,true,true,3
+"Powys Teaching UHB",155,2181,9448,11,7,2,29,54,0.001164,false,false,2
+"Powys Teaching UHB",156,2182,9517,4963,2984,51,245,365,0.521488,true,true,3
+"Powys Teaching UHB",157,2183,9586,1,0,1,0,0,0.000104,false,false,0
+"Powys Teaching UHB",158,2184,9442,1,1,1,0,0,0.000106,false,false,0
+"Powys Teaching UHB",159,2185,9614,4630,2800,40,216,365,0.481589,true,true,3
+"Powys Teaching UHB",160,2186,9406,2,2,1,0,14,0.000213,false,false,1
+"Powys Teaching UHB",161,2187,9646,4858,2962,51,226,364,0.503628,true,true,4
+"Powys Teaching UHB",162,2188,9473,4,2,1,0,27,0.000422,false,false,1
+"Powys Teaching UHB",163,2189,9473,3975,2210,42,329,365,0.419614,true,true,1
+"Powys Teaching UHB",164,2190,9428,3754,2143,42,274,365,0.398176,true,true,1
+"Powys Teaching UHB",165,2191,9642,4919,2877,45,228,365,0.510164,true,true,1
+"Powys Teaching UHB",166,2192,9491,4690,2852,46,211,365,0.494152,true,true,1
+"Powys Teaching UHB",167,2193,9469,3,3,1,0,26,0.000317,false,false,1
+"Powys Teaching UHB",168,2194,9525,2464,1192,47,354,365,0.258688,true,true,4
+"Powys Teaching UHB",169,2195,9501,3794,2118,44,319,365,0.399326,true,true,1
+"Powys Teaching UHB",170,2196,9588,4694,2774,51,202,364,0.489570,true,true,5
+"Powys Teaching UHB",171,2197,9470,4850,2927,52,217,365,0.512144,true,true,3
+"Powys Teaching UHB",172,2198,9447,4605,2761,50,212,365,0.487456,true,true,3
+"Powys Teaching UHB",173,2199,9526,4456,2611,43,266,365,0.467772,true,true,1
+"Powys Teaching UHB",174,2200,9569,10,6,2,56,78,0.001045,false,false,1
+"Powys Teaching UHB",175,2201,9395,4289,2489,48,257,365,0.456519,true,true,1
+"Powys Teaching UHB",176,2202,9417,4030,2290,42,277,365,0.427949,true,true,2
+"Powys Teaching UHB",177,2203,9457,3,3,1,0,13,0.000317,false,false,2
+"Powys Teaching UHB",178,2204,9468,4139,2274,48,328,365,0.437157,true,true,3
+"Powys Teaching UHB",179,2205,9602,1,1,1,0,0,0.000104,false,false,0
+"Powys Teaching UHB",180,2206,9439,3,1,1,0,17,0.000318,false,false,2
+"Powys Teaching UHB",181,2207,9536,1,1,1,0,0,0.000105,false,false,0
+"Powys Teaching UHB",182,2208,9520,3217,1588,50,354,365,0.337920,true,true,1
+"Powys Teaching UHB",183,2209,9563,3833,2210,44,307,365,0.400816,true,true,2
+"Powys Teaching UHB",184,2210,9464,6,3,1,0,47,0.000634,false,false,2
+"Powys Teaching UHB",185,2211,9444,8,4,1,0,52,0.000847,false,false,2
+"Powys Teaching UHB",186,2212,9572,1,1,1,0,0,0.000104,false,false,0
+"Powys Teaching UHB",187,2213,9447,2,1,1,0,10,0.000212,false,false,1
+"Powys Teaching UHB",188,2214,9519,4680,2828,49,222,365,0.491648,true,true,3
+"Powys Teaching UHB",189,2215,9499,4096,2364,40,301,365,0.431203,true,true,1
+"Powys Teaching UHB",190,2216,9556,4540,2731,45,257,365,0.475094,true,true,2
+"Powys Teaching UHB",191,2217,9311,3996,2314,55,263,365,0.429170,true,true,1
+"Powys Teaching UHB",192,2218,9332,1,1,1,0,0,0.000107,false,false,0
+"Powys Teaching UHB",193,2219,9425,4246,2460,39,244,365,0.450504,true,true,3
+"Powys Teaching UHB",194,2220,9445,1854,866,37,365,365,0.196294,true,true,3
+"Powys Teaching UHB",195,2221,9548,8,3,2,13,64,0.000838,false,false,3
+"Powys Teaching UHB",196,2222,9530,4602,2620,54,275,365,0.482896,true,true,2
+"Powys Teaching UHB",197,2223,9606,5059,3090,51,232,365,0.526650,true,true,1
+"Powys Teaching UHB",198,2224,9495,4679,2800,49,212,365,0.492786,true,true,2
+"Powys Teaching UHB",199,2225,9431,1,1,1,0,0,0.000106,false,false,0
+"Swansea Bay UHB",0,2026,29254,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",1,2027,29286,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",2,2028,29368,9608,5289,87,320,365,0.327159,true,true,2
+"Swansea Bay UHB",3,2029,29404,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",4,2030,29420,11167,6377,99,292,365,0.379572,true,true,1
+"Swansea Bay UHB",5,2031,29397,2,1,1,0,12,0.000068,false,false,1
+"Swansea Bay UHB",6,2032,29312,6812,3498,94,354,365,0.232396,true,true,2
+"Swansea Bay UHB",7,2033,29218,5487,2812,89,363,365,0.187795,true,true,2
+"Swansea Bay UHB",8,2034,29416,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",9,2035,29528,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",10,2036,29517,1434,703,28,340,365,0.048582,false,true,1
+"Swansea Bay UHB",11,2037,29484,2,1,1,0,15,0.000068,false,false,1
+"Swansea Bay UHB",12,2038,29318,2988,1401,60,365,365,0.101917,true,true,3
+"Swansea Bay UHB",13,2039,28994,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",14,2040,29340,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",15,2041,29525,11400,6469,104,270,365,0.386113,true,true,3
+"Swansea Bay UHB",16,2042,29177,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",17,2043,29256,6436,3326,78,349,365,0.219989,true,true,3
+"Swansea Bay UHB",18,2044,29380,5680,2874,80,361,365,0.193329,true,true,2
+"Swansea Bay UHB",19,2045,29375,2,2,1,0,17,0.000068,false,false,1
+"Swansea Bay UHB",20,2046,29647,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",21,2047,29181,3,2,1,0,26,0.000103,false,false,1
+"Swansea Bay UHB",22,2048,29230,4,2,1,0,30,0.000137,false,false,2
+"Swansea Bay UHB",23,2049,29340,9227,5033,84,328,365,0.314485,true,true,2
+"Swansea Bay UHB",24,2050,29065,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",25,2051,29231,737,325,26,364,365,0.025213,false,true,3
+"Swansea Bay UHB",26,2052,29334,10770,6134,91,288,365,0.367151,true,true,5
+"Swansea Bay UHB",27,2053,29537,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",28,2054,29562,11207,6151,105,314,365,0.379102,true,true,2
+"Swansea Bay UHB",29,2055,29456,6285,3093,93,364,365,0.213369,true,true,2
+"Swansea Bay UHB",30,2056,29364,10694,6016,94,259,365,0.364187,true,true,3
+"Swansea Bay UHB",31,2057,29244,3849,1868,60,349,365,0.131617,true,true,1
+"Swansea Bay UHB",32,2058,28975,5546,2714,79,359,365,0.191406,true,true,1
+"Swansea Bay UHB",33,2059,29662,11772,6744,97,288,365,0.396871,true,true,2
+"Swansea Bay UHB",34,2060,29304,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",35,2061,29477,8371,4473,86,347,365,0.283984,true,true,3
+"Swansea Bay UHB",36,2062,29262,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",37,2063,29392,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",38,2064,29405,2,2,1,0,16,0.000068,false,false,1
+"Swansea Bay UHB",39,2065,29400,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",40,2066,29273,2,0,1,0,12,0.000068,false,false,1
+"Swansea Bay UHB",41,2067,29458,4631,2244,75,349,365,0.157207,true,true,1
+"Swansea Bay UHB",42,2068,29493,10998,6102,100,313,365,0.372902,true,true,3
+"Swansea Bay UHB",43,2069,29501,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",44,2070,29364,6512,3222,82,358,365,0.221768,true,true,2
+"Swansea Bay UHB",45,2071,29351,2,2,1,0,15,0.000068,false,false,1
+"Swansea Bay UHB",46,2072,29455,21,15,2,10,90,0.000713,false,false,3
+"Swansea Bay UHB",47,2073,29367,9561,5262,88,286,365,0.325570,true,true,4
+"Swansea Bay UHB",48,2074,29267,10230,5795,89,294,365,0.349540,true,true,3
+"Swansea Bay UHB",49,2075,29178,5138,2584,82,359,365,0.176092,true,true,5
+"Swansea Bay UHB",50,2076,29138,11,7,1,0,67,0.000378,false,false,2
+"Swansea Bay UHB",51,2077,29213,10,7,2,45,64,0.000342,false,false,1
+"Swansea Bay UHB",52,2078,29222,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",53,2079,29204,8802,4751,99,329,365,0.301397,true,true,2
+"Swansea Bay UHB",54,2080,29209,2984,1426,48,354,365,0.102160,true,true,4
+"Swansea Bay UHB",55,2081,29398,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",56,2082,29219,7022,3566,90,356,365,0.240323,true,true,3
+"Swansea Bay UHB",57,2083,29238,6,4,1,0,51,0.000205,false,false,1
+"Swansea Bay UHB",58,2084,29435,6368,3161,91,362,365,0.216341,true,true,2
+"Swansea Bay UHB",59,2085,29392,3,3,1,0,26,0.000102,false,false,1
+"Swansea Bay UHB",60,2086,29357,8499,4501,92,348,365,0.289505,true,true,2
+"Swansea Bay UHB",61,2087,29160,8264,4440,89,334,365,0.283402,true,true,3
+"Swansea Bay UHB",62,2088,29536,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",63,2089,29342,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",64,2090,29438,1574,709,37,361,365,0.053468,true,true,1
+"Swansea Bay UHB",65,2091,29139,7492,3862,106,352,365,0.257112,true,true,1
+"Swansea Bay UHB",66,2092,29573,9366,5046,99,340,365,0.316708,true,true,2
+"Swansea Bay UHB",67,2093,29427,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",68,2094,29368,2810,1299,58,362,365,0.095682,true,true,2
+"Swansea Bay UHB",69,2095,29203,2,1,1,0,17,0.000068,false,false,1
+"Swansea Bay UHB",70,2096,29459,7245,3828,79,306,365,0.245935,true,true,3
+"Swansea Bay UHB",71,2097,29365,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",72,2098,29060,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",73,2099,29278,9025,4883,87,323,365,0.308252,true,true,3
+"Swansea Bay UHB",74,2100,29453,10097,5725,99,299,365,0.342817,true,true,2
+"Swansea Bay UHB",75,2101,29377,4499,2184,80,360,365,0.153147,true,true,3
+"Swansea Bay UHB",76,2102,29645,8583,4537,87,332,365,0.289526,true,true,3
+"Swansea Bay UHB",77,2103,29578,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",78,2104,29355,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",79,2105,29196,7278,3870,77,327,365,0.249281,true,true,2
+"Swansea Bay UHB",80,2106,29710,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",81,2107,29197,6111,3099,79,354,365,0.209302,true,true,3
+"Swansea Bay UHB",82,2108,29296,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",83,2109,29356,2,2,1,0,11,0.000068,false,false,1
+"Swansea Bay UHB",84,2110,29248,5683,2730,86,362,365,0.194304,true,true,2
+"Swansea Bay UHB",85,2111,29343,7402,3978,80,351,365,0.252258,true,true,2
+"Swansea Bay UHB",86,2112,29363,2,2,1,0,12,0.000068,false,false,1
+"Swansea Bay UHB",87,2113,29158,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",88,2114,29494,3137,1497,54,360,365,0.106361,true,true,1
+"Swansea Bay UHB",89,2115,29219,5988,2961,95,363,365,0.204935,true,true,2
+"Swansea Bay UHB",90,2116,29695,3,1,1,0,31,0.000101,false,false,1
+"Swansea Bay UHB",91,2117,29489,6371,3222,85,365,365,0.216047,true,true,1
+"Swansea Bay UHB",92,2118,29590,7,7,1,0,63,0.000237,false,false,2
+"Swansea Bay UHB",93,2119,29225,9006,4939,97,322,365,0.308161,true,true,2
+"Swansea Bay UHB",94,2120,29446,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",95,2121,29257,9129,5008,88,324,365,0.312028,true,true,2
+"Swansea Bay UHB",96,2122,29274,5,3,1,0,39,0.000171,false,false,2
+"Swansea Bay UHB",97,2123,29297,11533,6550,97,275,365,0.393658,true,true,4
+"Swansea Bay UHB",98,2124,29332,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",99,2125,29351,6,2,1,0,75,0.000204,false,false,1
+"Swansea Bay UHB",100,2126,29212,6965,3571,87,360,365,0.238429,true,true,1
+"Swansea Bay UHB",101,2127,29296,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",102,2128,29284,1136,553,23,351,365,0.038793,false,true,2
+"Swansea Bay UHB",103,2129,29300,8,4,1,0,84,0.000273,false,false,2
+"Swansea Bay UHB",104,2130,29318,2,1,1,0,16,0.000068,false,false,1
+"Swansea Bay UHB",105,2131,29390,15,6,1,0,131,0.000510,false,false,1
+"Swansea Bay UHB",106,2132,29537,8126,4389,93,326,365,0.275113,true,true,1
+"Swansea Bay UHB",107,2133,29334,8884,4853,83,316,365,0.302857,true,true,3
+"Swansea Bay UHB",108,2134,29296,10097,5543,106,324,365,0.344655,true,true,1
+"Swansea Bay UHB",109,2135,29437,7216,3793,90,338,365,0.245134,true,true,3
+"Swansea Bay UHB",110,2136,29451,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",111,2137,29398,4585,2238,74,358,365,0.155963,true,true,1
+"Swansea Bay UHB",112,2138,29239,6,2,2,43,56,0.000205,false,false,1
+"Swansea Bay UHB",113,2139,29292,2,1,1,0,16,0.000068,false,false,1
+"Swansea Bay UHB",114,2140,29264,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",115,2141,29304,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",116,2142,29200,6588,3465,77,360,365,0.225616,true,true,2
+"Swansea Bay UHB",117,2143,29695,83,51,4,99,187,0.002795,false,false,3
+"Swansea Bay UHB",118,2144,29363,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",119,2145,29432,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",120,2146,29386,3,3,1,0,25,0.000102,false,false,1
+"Swansea Bay UHB",121,2147,29253,5431,2687,77,360,365,0.185656,true,true,2
+"Swansea Bay UHB",122,2148,29393,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",123,2149,29338,1752,818,33,354,365,0.059718,true,true,1
+"Swansea Bay UHB",124,2150,29324,30,16,2,76,206,0.001023,false,false,1
+"Swansea Bay UHB",125,2151,29268,5135,2559,78,355,365,0.175448,true,true,2
+"Swansea Bay UHB",126,2152,29019,9000,4883,88,323,365,0.310142,true,true,2
+"Swansea Bay UHB",127,2153,29295,7591,4021,92,339,365,0.259123,true,true,3
+"Swansea Bay UHB",128,2154,29135,9809,5408,91,301,365,0.336674,true,true,2
+"Swansea Bay UHB",129,2155,29355,8586,4692,84,327,365,0.292489,true,true,2
+"Swansea Bay UHB",130,2156,29536,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",131,2157,29374,15,6,1,0,101,0.000511,false,false,2
+"Swansea Bay UHB",132,2158,29377,2,2,1,0,14,0.000068,false,false,1
+"Swansea Bay UHB",133,2159,29318,2345,1182,43,357,365,0.079985,true,true,1
+"Swansea Bay UHB",134,2160,29379,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",135,2161,29256,4992,2524,76,353,365,0.170632,true,true,2
+"Swansea Bay UHB",136,2162,29414,4,2,1,0,16,0.000136,false,false,3
+"Swansea Bay UHB",137,2163,29524,3,2,1,0,12,0.000102,false,false,2
+"Swansea Bay UHB",138,2164,29400,4,3,1,0,43,0.000136,false,false,1
+"Swansea Bay UHB",139,2165,29157,6,4,1,0,30,0.000206,false,false,3
+"Swansea Bay UHB",140,2166,29813,2,2,1,0,10,0.000067,false,false,1
+"Swansea Bay UHB",141,2167,29278,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",142,2168,29448,452,209,15,361,365,0.015349,false,true,1
+"Swansea Bay UHB",143,2169,29458,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",144,2170,29253,5,2,1,0,53,0.000171,false,false,1
+"Swansea Bay UHB",145,2171,29258,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",146,2172,29488,6,3,1,0,49,0.000203,false,false,2
+"Swansea Bay UHB",147,2173,29429,1129,472,31,358,365,0.038364,false,true,2
+"Swansea Bay UHB",148,2174,29294,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",149,2175,29087,1849,922,35,365,365,0.063568,true,true,3
+"Swansea Bay UHB",150,2176,29412,2,2,1,0,17,0.000068,false,false,1
+"Swansea Bay UHB",151,2177,29361,7658,4065,78,329,365,0.260822,true,true,2
+"Swansea Bay UHB",152,2178,29293,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",153,2179,29495,10656,6013,91,299,365,0.361282,true,true,4
+"Swansea Bay UHB",154,2180,29216,10276,5808,107,312,365,0.351725,true,true,1
+"Swansea Bay UHB",155,2181,29163,10018,5601,87,318,365,0.343517,true,true,2
+"Swansea Bay UHB",156,2182,29418,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",157,2183,29185,12,10,2,83,100,0.000411,false,false,2
+"Swansea Bay UHB",158,2184,29433,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",159,2185,29570,4,3,1,0,40,0.000135,false,false,1
+"Swansea Bay UHB",160,2186,29539,10283,5594,104,308,365,0.348116,true,true,1
+"Swansea Bay UHB",161,2187,29387,8679,4555,110,333,365,0.295335,true,true,1
+"Swansea Bay UHB",162,2188,29673,4,2,1,0,33,0.000135,false,false,1
+"Swansea Bay UHB",163,2189,29143,2,2,1,0,10,0.000069,false,false,1
+"Swansea Bay UHB",164,2190,29311,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",165,2191,29452,6,2,1,0,45,0.000204,false,false,3
+"Swansea Bay UHB",166,2192,29400,3,1,1,0,26,0.000102,false,false,1
+"Swansea Bay UHB",167,2193,29371,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",168,2194,29306,17,5,1,0,119,0.000580,false,false,2
+"Swansea Bay UHB",169,2195,29416,2,2,1,0,13,0.000068,false,false,1
+"Swansea Bay UHB",170,2196,29382,7493,3911,85,351,365,0.255020,true,true,1
+"Swansea Bay UHB",171,2197,29062,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",172,2198,29308,8979,4843,93,317,365,0.306367,true,true,3
+"Swansea Bay UHB",173,2199,29423,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",174,2200,29485,886,423,20,359,365,0.030049,false,true,3
+"Swansea Bay UHB",175,2201,29350,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",176,2202,29176,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",177,2203,29472,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",178,2204,29287,6,4,2,24,39,0.000205,false,false,1
+"Swansea Bay UHB",179,2205,29636,5644,2692,99,353,365,0.190444,true,true,1
+"Swansea Bay UHB",180,2206,29480,3,3,1,0,17,0.000102,false,false,2
+"Swansea Bay UHB",181,2207,29468,7033,3545,90,355,365,0.238666,true,true,2
+"Swansea Bay UHB",182,2208,29457,3,2,1,0,25,0.000102,false,false,1
+"Swansea Bay UHB",183,2209,29311,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",184,2210,29693,8729,4750,92,332,365,0.293975,true,true,2
+"Swansea Bay UHB",185,2211,29441,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",186,2212,29327,2939,1463,49,355,365,0.100215,true,true,2
+"Swansea Bay UHB",187,2213,29297,1,0,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",188,2214,29250,7304,3676,99,352,365,0.249709,true,true,2
+"Swansea Bay UHB",189,2215,29474,6801,3574,93,347,365,0.230746,true,true,2
+"Swansea Bay UHB",190,2216,29348,2,1,1,0,14,0.000068,false,false,1
+"Swansea Bay UHB",191,2217,29394,2,1,1,0,16,0.000068,false,false,1
+"Swansea Bay UHB",192,2218,29311,1,1,1,0,0,0.000034,false,false,0
+"Swansea Bay UHB",193,2219,29204,6707,3489,81,356,365,0.229660,true,true,2
+"Swansea Bay UHB",194,2220,29361,3,1,1,0,15,0.000102,false,false,2
+"Swansea Bay UHB",195,2221,29415,1926,833,43,363,365,0.065477,true,true,1
+"Swansea Bay UHB",196,2222,29465,6459,3221,90,350,365,0.219209,true,true,1
+"Swansea Bay UHB",197,2223,29809,7484,3738,105,351,365,0.251065,true,true,2
+"Swansea Bay UHB",198,2224,29015,10569,5962,88,291,365,0.364260,true,true,2
+"Swansea Bay UHB",199,2225,29352,1,0,1,0,0,0.000034,false,false,0

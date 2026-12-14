@@ -1,0 +1,133 @@
+==================================================================================
+  MEASLES OUTBREAK SIMULATOR  |  CMP7001 PRAC1  |  discrete-event model of Wales
+==================================================================================
+  CHECK 1 - realised reproduction number (fully susceptible, direct infections of the seed)
+------------------------------------------------------------------------------------------------
+  p       Board                        Runs   Mean R      SD  Median     Max   95% CI of R  12<=R<=18?
+  0.1625  Aneurin Bevan UHB             500    14.43    5.62    14.0      32  13.94-14.92   YES
+------------------------------------------------------------------------------------------------
+  Realised R by the seed's age band:
+    0-1y    seeds=   8  mean direct infections= 10.75
+    2-4y    seeds=  14  mean direct infections= 12.43
+    5-15y   seeds=  73  mean direct infections= 20.49
+    16-24y  seeds=  31  mean direct infections= 17.90
+    25-29y  seeds=  41  mean direct infections= 15.80
+    30-44y  seeds= 100  mean direct infections= 16.88
+    45-56y  seeds=  82  mean direct infections= 14.55
+    57-64y  seeds=  60  mean direct infections= 10.47
+    65+y    seeds=  91  mean direct infections=  8.22
+  PASS: mean R = 14.43 is inside 12-18 (target 15).
+==================================================================================
+  MEASLES OUTBREAK SIMULATOR  |  CMP7001 PRAC1  |  discrete-event model of Wales
+==================================================================================
+  CHECK 1 - realised reproduction number (fully susceptible, direct infections of the seed)
+------------------------------------------------------------------------------------------------
+  p       Board                        Runs   Mean R      SD  Median     Max   95% CI of R  12<=R<=18?
+  0.1625  Betsi Cadwaladr UHB           500    13.27    5.73    13.0      32  12.77-13.77   YES
+------------------------------------------------------------------------------------------------
+  Realised R by the seed's age band:
+    0-1y    seeds=   7  mean direct infections=  8.14
+    2-4y    seeds=  22  mean direct infections= 13.55
+    5-15y   seeds=  50  mean direct infections= 20.68
+    16-24y  seeds=  48  mean direct infections= 18.73
+    25-29y  seeds=  28  mean direct infections= 15.46
+    30-44y  seeds=  71  mean direct infections= 15.49
+    45-56y  seeds=  82  mean direct infections= 14.12
+    57-64y  seeds=  60  mean direct infections= 10.13
+    65+y    seeds= 132  mean direct infections=  7.93
+  PASS: mean R = 13.27 is inside 12-18 (target 15).
+==================================================================================
+  MEASLES OUTBREAK SIMULATOR  |  CMP7001 PRAC1  |  discrete-event model of Wales
+==================================================================================
+  CHECK 1 - realised reproduction number (fully susceptible, direct infections of the seed)
+------------------------------------------------------------------------------------------------
+  p       Board                        Runs   Mean R      SD  Median     Max   95% CI of R  12<=R<=18?
+  0.1625  Cardiff and Vale UHB          500    14.85    5.92    15.0      33  14.33-15.37   YES
+------------------------------------------------------------------------------------------------
+  Realised R by the seed's age band:
+    0-1y    seeds=  11  mean direct infections=  9.09
+    2-4y    seeds=   9  mean direct infections= 13.33
+    5-15y   seeds=  60  mean direct infections= 19.72
+    16-24y  seeds=  89  mean direct infections= 19.00
+    25-29y  seeds=  43  mean direct infections= 16.86
+    30-44y  seeds= 102  mean direct infections= 16.88
+    45-56y  seeds=  58  mean direct infections= 14.47
+    57-64y  seeds=  37  mean direct infections=  9.51
+    65+y    seeds=  91  mean direct infections=  7.62
+  PASS: mean R = 14.85 is inside 12-18 (target 15).
+==================================================================================
+  MEASLES OUTBREAK SIMULATOR  |  CMP7001 PRAC1  |  discrete-event model of Wales
+==================================================================================
+  CHECK 1 - realised reproduction number (fully susceptible, direct infections of the seed)
+------------------------------------------------------------------------------------------------
+  p       Board                        Runs   Mean R      SD  Median     Max   95% CI of R  12<=R<=18?
+  0.1625  Cwm Taf Morgannwg UHB         500    14.38    5.60    14.0      30  13.89-14.88   YES
+------------------------------------------------------------------------------------------------
+  Realised R by the seed's age band:
+    0-1y    seeds=  10  mean direct infections= 10.00
+    2-4y    seeds=  20  mean direct infections= 14.20
+    5-15y   seeds=  62  mean direct infections= 20.89
+    16-24y  seeds=  40  mean direct infections= 18.53
+    25-29y  seeds=  34  mean direct infections= 17.35
+    30-44y  seeds= 112  mean direct infections= 16.63
+    45-56y  seeds=  68  mean direct infections= 14.29
+    57-64y  seeds=  54  mean direct infections= 10.57
+    65+y    seeds= 100  mean direct infections=  7.77
+  PASS: mean R = 14.38 is inside 12-18 (target 15).
+==================================================================================
+  MEASLES OUTBREAK SIMULATOR  |  CMP7001 PRAC1  |  discrete-event model of Wales
+==================================================================================
+  CHECK 1 - realised reproduction number (fully susceptible, direct infections of the seed)
+------------------------------------------------------------------------------------------------
+  p       Board                        Runs   Mean R      SD  Median     Max   95% CI of R  12<=R<=18?
+  0.1625  Hywel Dda UHB                 500    13.64    5.73    14.0      30  13.14-14.14   YES
+------------------------------------------------------------------------------------------------
+  Realised R by the seed's age band:
+    0-1y    seeds=  12  mean direct infections= 10.58
+    2-4y    seeds=  11  mean direct infections= 12.18
+    5-15y   seeds=  60  mean direct infections= 20.72
+    16-24y  seeds=  30  mean direct infections= 18.60
+    25-29y  seeds=  31  mean direct infections= 16.65
+    30-44y  seeds=  88  mean direct infections= 16.39
+    45-56y  seeds=  80  mean direct infections= 14.81
+    57-64y  seeds=  71  mean direct infections=  9.70
+    65+y    seeds= 117  mean direct infections=  7.91
+  PASS: mean R = 13.64 is inside 12-18 (target 15).
+==================================================================================
+  MEASLES OUTBREAK SIMULATOR  |  CMP7001 PRAC1  |  discrete-event model of Wales
+==================================================================================
+  CHECK 1 - realised reproduction number (fully susceptible, direct infections of the seed)
+------------------------------------------------------------------------------------------------
+  p       Board                        Runs   Mean R      SD  Median     Max   95% CI of R  12<=R<=18?
+  0.1625  Powys Teaching UHB            500    13.39    5.92    13.0      33  12.87-13.91   YES
+------------------------------------------------------------------------------------------------
+  Realised R by the seed's age band:
+    0-1y    seeds=   7  mean direct infections=  8.71
+    2-4y    seeds=   6  mean direct infections= 14.17
+    5-15y   seeds=  53  mean direct infections= 21.53
+    16-24y  seeds=  46  mean direct infections= 18.61
+    25-29y  seeds=  31  mean direct infections= 15.77
+    30-44y  seeds=  82  mean direct infections= 16.34
+    45-56y  seeds=  69  mean direct infections= 14.45
+    57-64y  seeds=  68  mean direct infections=  9.96
+    65+y    seeds= 138  mean direct infections=  7.59
+  PASS: mean R = 13.39 is inside 12-18 (target 15).
+==================================================================================
+  MEASLES OUTBREAK SIMULATOR  |  CMP7001 PRAC1  |  discrete-event model of Wales
+==================================================================================
+  CHECK 1 - realised reproduction number (fully susceptible, direct infections of the seed)
+------------------------------------------------------------------------------------------------
+  p       Board                        Runs   Mean R      SD  Median     Max   95% CI of R  12<=R<=18?
+  0.1625  Swansea Bay UHB               500    14.08    5.50    14.0      30  13.60-14.56   YES
+------------------------------------------------------------------------------------------------
+  Realised R by the seed's age band:
+    0-1y    seeds=   9  mean direct infections= 10.11
+    2-4y    seeds=  15  mean direct infections= 13.67
+    5-15y   seeds=  54  mean direct infections= 20.04
+    16-24y  seeds=  57  mean direct infections= 18.58
+    25-29y  seeds=  22  mean direct infections= 16.50
+    30-44y  seeds= 100  mean direct infections= 16.42
+    45-56y  seeds=  82  mean direct infections= 14.65
+    57-64y  seeds=  57  mean direct infections= 10.07
+    65+y    seeds= 104  mean direct infections=  7.91
+  PASS: mean R = 14.08 is inside 12-18 (target 15).
